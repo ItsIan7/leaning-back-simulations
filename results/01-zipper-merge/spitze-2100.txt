@@ -1,0 +1,15 @@
+60 Seeds je Fall, 665802 Autos gesamt, 96.5 s Rechenzeit
+
+=== Spitze 2100 Autos/h ===
+Fall                                   | Fahrzeit s (+-) | Spur0  | Spur1  | S1 frueh | S1 spaet | p95   | Stau max m | Stau Spur0/1  | harte Brems./1000 | Stops/Auto | Ausgang/h | Kontakte / haengen / Einfahrt blockiert
+Alle frueh                             |     594 ( 4.3) |  593.5 |  594.5 |    594.5 |      NaN | 880.3 |     5033.1 | 5022.7 / 4965.4 |                 0 |        0.1 |    1448.2 | 0 / 0 / 0
+Alle spaet, jeder laesst einen rein    |   585.5 ( 4.3) |  587.4 |  583.2 |      NaN |    583.2 | 879.3 |     1332.4 | 1267.1 / 1245.7 |                 0 |        0.1 |    1448.8 | 0 / 0 / 0
+Alle spaet, 70 % lassen rein           |   685.1 ( 5.7) |  568.6 |  800.8 |      NaN |    800.8 | 1187.4 |     1583.8 | 1202.4 / 1580.6 |                 0 |          2 |      1395 | 0 / 0 / 0
+Alle spaet, 30 % lassen rein           |   877.3 ( 6.4) |    541 | 1213.6 |      NaN |   1213.6 | 1900.2 |     2004.8 | 1018.8 / 2004.8 |                 0 |        8.4 |      1340 | 0 / 0 / 0
+Halb frueh, halb spaet                 |   654.1 ( 5.5) |  701.3 |  606.9 |    704.4 |    510.1 | 1081.6 |     2489.5 | 2489.3 / 2429.8 |                 0 |        0.3 |      1404 | 0 / 0 / 0
+Ueblich: 30 % spaet, 70 % frueh        |   639.3 ( 5.4) |  666.3 |  612.3 |    668.8 |    481.5 | 1012.5 |     3128.3 | 3119.3 / 3047.6 |                 0 |        0.2 |    1422.6 | 0 / 0 / 0
+Alle frueh, jeder laesst einen rein    |   586.3 ( 4.3) |  586.5 |  586.1 |    586.1 |      NaN | 869.7 |       6068 | 6066.2 / 5920.9 |                 0 |          0 |    1449.2 | 0 / 0 / 1198
+30 % spaet, jeder laesst einen rein    |   585.8 ( 4.3) |  608.3 |  563.3 |    609.9 |    455.4 | 907.9 |     3201.6 | 3198.2 / 2781.4 |                 0 |        0.1 |    1449.6 | 0 / 0 / 0
+Halb und halb, jeder laesst rein       |   585.6 ( 4.3) |  623.3 |  547.8 |    625.6 |    470.5 | 942.2 |     2446.6 |  2446 / 1131.5 |                 0 |        0.1 |    1449.4 | 0 / 0 / 0
+
+Geschrieben: C:\LeaningBack\folgen\01-einfaedeln\ergebnisse\spitze-2100.json

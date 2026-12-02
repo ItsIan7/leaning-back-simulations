@@ -1,0 +1,28 @@
+
+=== Spitze 1700/h, 20 Seeds ===
+Variante                              | frueh: Zeit s / Stau m / Ausgang | spaet: Zeit s / Stau m / Ausgang | spaet minus frueh | Fehler
+Grundfall (Anordnen 600 m, Wechsel 150 m)  |   448 /  1842 /  1444       |   448 /   696 /  1444       |     -1 s        | 0
+Anordnen ab 150 m                          |   448 /  1854 /  1444       |   463 /   602 /  1405       |     15 s        | 0
+Anordnen ab 300 m                          |   448 /  1831 /  1444       |   447 /   591 /  1446       |     -1 s        | 0
+Anordnen ab 900 m                          |   448 /  1840 /  1444       |   448 /   880 /  1444       |     -0 s        | 0
+Wechsel auf den letzten 75 m               |   448 /  1831 /  1444       |   448 /   691 /  1445       |      0 s        | 0
+Wechsel auf den letzten 300 m              |   448 /  1842 /  1444       |   447 /   716 /  1444       |     -1 s        | 0
+Wechsel ueberall in der Zone               |   448 /  1855 /  1444       |   447 /   750 /  1444       |     -1 s        | 0
+Bremsen fuers Reinlassen 1,0               |   448 /  1842 /  1444       |   447 /   690 /  1444       |     -1 s        | 0
+Bremsen fuers Reinlassen 3,0               |   448 /  1840 /  1444       |   448 /   700 /  1444       |     -0 s        | 0
+Tempo in der Engstelle 80 km/h             |   412 /  1454 /  1530       |   411 /   602 /  1526       |     -0 s        | 0
+Tempo in der Engstelle 40 km/h             |   546 /  2345 /  1284       |   545 /   894 /  1284       |     -0 s        | 0
+
+=== Spitze 2100/h, 20 Seeds ===
+Variante                              | frueh: Zeit s / Stau m / Ausgang | spaet: Zeit s / Stau m / Ausgang | spaet minus frueh | Fehler
+Grundfall (Anordnen 600 m, Wechsel 150 m)  |   580 /  5869 /  1450       |   579 /  1294 /  1450       |     -1 s        | 0
+Anordnen ab 150 m                          |   580 /  5824 /  1450       |   613 /  1231 /  1402       |     34 s        | 0
+Anordnen ab 300 m                          |   580 /  5781 /  1450       |   578 /  1225 /  1450       |     -1 s        | 0
+Anordnen ab 900 m                          |   580 /  5969 /  1450       |   580 /  1411 /  1451       |     -0 s        | 0
+Wechsel auf den letzten 75 m               |   580 /  5845 /  1450       |   579 /  1291 /  1450       |     -0 s        | 0
+Wechsel auf den letzten 300 m              |   580 /  5853 /  1450       |   579 /  1333 /  1450       |     -1 s        | 0
+Wechsel ueberall in der Zone               |   580 /  5880 /  1450       |   586 /  1394 /  1445       |      6 s        | 0
+Bremsen fuers Reinlassen 1,0               |   580 /  5881 /  1450       |   579 /  1295 /  1450       |     -1 s        | 0
+Bremsen fuers Reinlassen 3,0               |   580 /  5886 /  1450       |   579 /  1295 /  1450       |     -1 s        | 0
+Tempo in der Engstelle 80 km/h             |   521 /  5718 /  1532       |   521 /  1197 /  1529       |     -0 s        | 0
+Tempo in der Engstelle 40 km/h             |   738 /  5968 /  1288       |   738 /  1479 /  1288       |     -0 s        | 0

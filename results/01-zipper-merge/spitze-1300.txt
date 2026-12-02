@@ -1,0 +1,15 @@
+60 Seeds je Fall, 533169 Autos gesamt, 47.0 s Rechenzeit
+
+=== Spitze 1300 Autos/h ===
+Fall                                   | Fahrzeit s (+-) | Spur0  | Spur1  | S1 frueh | S1 spaet | p95   | Stau max m | Stau Spur0/1  | harte Brems./1000 | Stops/Auto | Ausgang/h | Kontakte / haengen / Einfahrt blockiert
+Alle frueh                             |   390.9 ( 0.6) |  390.4 |  391.3 |    391.3 |      NaN | 422.1 |      224.5 | 199.6 / 140.3 |                 0 |          0 |    1375.4 | 0 / 0 / 0
+Alle spaet, jeder laesst einen rein    |   389.7 ( 0.4) |    390 |  389.5 |      NaN |    389.5 | 417.9 |      320.2 | 308.4 / 130.2 |                 0 |          0 |      1390 | 0 / 0 / 0
+Alle spaet, 70 % lassen rein           |   391.3 ( 0.7) |    391 |  391.5 |      NaN |    391.5 | 423.6 |      416.7 | 326.4 / 373.1 |                 0 |          0 |    1370.4 | 0 / 0 / 0
+Alle spaet, 30 % lassen rein           |   404.8 ( 2.5) |  401.6 |    408 |      NaN |      408 | 473.6 |      401.6 | 319.3 / 385.4 |                 0 |        0.3 |    1306.6 | 0 / 0 / 0
+Halb frueh, halb spaet                 |   390.9 ( 0.6) |  390.8 |  391.1 |    391.3 |    390.8 | 422.6 |      282.4 | 222.4 / 239.6 |                 0 |          0 |      1373 | 0 / 0 / 0
+Ueblich: 30 % spaet, 70 % frueh        |     391 ( 0.6) |  390.8 |  391.2 |    391.6 |    390.4 | 422.9 |        251 |   215 / 205.3 |                 0 |          0 |    1372.6 | 0 / 0 / 0
+Alle frueh, jeder laesst einen rein    |   389.9 ( 0.4) |  389.8 |    390 |      390 |      NaN | 418.6 |      221.6 | 200.7 / 104.3 |                 0 |          0 |    1389.2 | 0 / 0 / 0
+30 % spaet, jeder laesst einen rein    |   389.8 ( 0.4) |    390 |  389.6 |    390.2 |    388.3 | 418.2 |      199.5 | 180.8 / 103.8 |                 0 |          0 |    1389.8 | 0 / 0 / 0
+Halb und halb, jeder laesst rein       |   389.8 ( 0.4) |    390 |  389.5 |    390.1 |    388.9 |   418 |      211.9 |   205 / 100.6 |                 0 |          0 |    1389.4 | 0 / 0 / 0
+
+Geschrieben: C:\LeaningBack\folgen\01-einfaedeln\ergebnisse\spitze-1300.json
