@@ -13,7 +13,8 @@ the comments under the video.
 
 ## Episode 1: merge early or at the last second?
 
-*The Last-Second Merger Is Cutting the Line. He's Also Right.*
+*I Simulated 1.8 Million Cars. The Driver Who Cuts In Last Is Right.*
+Video: https://youtu.be/aTnZnLTVz9c
 
 Two lanes, 8 km, then one lane ends at a 600 m work zone. Cars follow the
 Intelligent Driver Model (Treiber, Hennecke, Helbing, Physical Review E 62,
