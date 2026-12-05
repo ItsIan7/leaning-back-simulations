@@ -1,0 +1,35 @@
+1. Ein Auto allein, geradeaus. Erwartet: Kreisverkehr und Stoppschild kosten einige Sekunden, die Ampel je nach Phase.
+   Kreisverkehr    : 1 Autos, Verlust 7.2 s (rechts/gerade/links 0.0/7.2/0.0), Halte je Auto 0.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel fest      : 1 Autos, Verlust 10.6 s (rechts/gerade/links 0.0/10.6/0.0), Halte je Auto 1.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel mit Fuehler: 1 Autos, Verlust 0.0 s (rechts/gerade/links 0.0/0.0/0.0), Halte je Auto 0.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel, Abbiegespur: 1 Autos, Verlust 10.6 s (rechts/gerade/links 0.0/10.6/0.0), Halte je Auto 1.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel, Spur+Fuehler: 1 Autos, Verlust 0.0 s (rechts/gerade/links 0.0/0.0/0.0), Halte je Auto 0.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Stoppschild     : 1 Autos, Verlust 7.5 s (rechts/gerade/links 0.0/7.5/0.0), Halte je Auto 0.00, laengste Schlange 0, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+2. Wenig Verkehr, 100 Autos/h je Arm, 30 Minuten. Erwartet: keine Schlangen, keine harten Bremsungen, niemand bleibt haengen.
+   Kreisverkehr    : 206 Autos, Verlust 8.9 s (rechts/gerade/links 4.6/8.8/12.7), Halte je Auto 0.04, laengste Schlange 1, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel fest      : 206 Autos, Verlust 11.9 s (rechts/gerade/links 7.3/10.8/19.1), Halte je Auto 0.45, laengste Schlange 4, harte Bremsungen 1, Beruehrungen 0, haengen geblieben 0
+   Ampel mit Fuehler: 206 Autos, Verlust 6.7 s (rechts/gerade/links 7.2/5.9/9.0), Halte je Auto 0.22, laengste Schlange 2, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel, Abbiegespur: 206 Autos, Verlust 10.7 s (rechts/gerade/links 6.5/9.7/17.5), Halte je Auto 0.39, laengste Schlange 4, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel, Spur+Fuehler: 206 Autos, Verlust 6.3 s (rechts/gerade/links 6.4/5.6/8.4), Halte je Auto 0.22, laengste Schlange 2, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Stoppschild     : 206 Autos, Verlust 8.9 s (rechts/gerade/links 8.7/8.6/10.2), Halte je Auto 0.14, laengste Schlange 2, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+3. Mittlere Last, 300 Autos/h je Arm, 30 Minuten.
+   Kreisverkehr    : 569 Autos, Verlust 11.2 s (rechts/gerade/links 7.7/11.2/14.7), Halte je Auto 0.19, laengste Schlange 3, harte Bremsungen 3, Beruehrungen 0, haengen geblieben 0
+   Ampel fest      : 569 Autos, Verlust 20.2 s (rechts/gerade/links 17.0/19.8/25.0), Halte je Auto 0.76, laengste Schlange 14, harte Bremsungen 3, Beruehrungen 0, haengen geblieben 0
+   Ampel mit Fuehler: 569 Autos, Verlust 12.6 s (rechts/gerade/links 12.5/11.0/17.7), Halte je Auto 0.56, laengste Schlange 8, harte Bremsungen 2, Beruehrungen 0, haengen geblieben 0
+   Ampel, Abbiegespur: 569 Autos, Verlust 15.1 s (rechts/gerade/links 12.3/14.7/19.3), Halte je Auto 0.59, laengste Schlange 7, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Ampel, Spur+Fuehler: 569 Autos, Verlust 10.1 s (rechts/gerade/links 9.5/9.3/13.2), Halte je Auto 0.43, laengste Schlange 3, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+   Stoppschild     : 569 Autos, Verlust 11.8 s (rechts/gerade/links 11.8/11.5/12.6), Halte je Auto 0.52, laengste Schlange 4, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0
+4. Ueberlast, 900 Autos/h je Arm, 20 Minuten. Erwartet: lange Schlangen, aber alle kommen durch, keine Beruehrung.
+   Kreisverkehr    : 1205 Autos, Verlust 283.2 s (rechts/gerade/links 275.3/284.0/289.9), Halte je Auto 4.94, laengste Schlange 97, harte Bremsungen 2, Beruehrungen 0, haengen geblieben 0, alles durch nach 1813 s, Durchsatz je Arm 590/610/594/600 pro Stunde
+   Ampel fest      : 1205 Autos, Verlust 709.8 s (rechts/gerade/links 699.6/709.2/723.2), Halte je Auto 14.99, laengste Schlange 191, harte Bremsungen 13, Beruehrungen 0, haengen geblieben 0, alles durch nach 2763 s, Durchsatz je Arm 387/400/390/393 pro Stunde
+   Ampel mit Fuehler: 1205 Autos, Verlust 695.5 s (rechts/gerade/links 682.5/698.4/701.9), Halte je Auto 11.33, laengste Schlange 169, harte Bremsungen 8, Beruehrungen 0, haengen geblieben 0, alles durch nach 2611 s, Durchsatz je Arm 409/423/412/416 pro Stunde
+   Ampel, Abbiegespur: 1205 Autos, Verlust 196.4 s (rechts/gerade/links 188.6/191.9/218.6), Halte je Auto 5.01, laengste Schlange 65, harte Bremsungen 3, Beruehrungen 0, haengen geblieben 0, alles durch nach 1631 s, Durchsatz je Arm 656/678/660/667 pro Stunde
+   Ampel, Spur+Fuehler: 1205 Autos, Verlust 203.4 s (rechts/gerade/links 177.5/184.3/289.7), Halte je Auto 4.28, laengste Schlange 107, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0, alles durch nach 1646 s, Durchsatz je Arm 650/671/654/661 pro Stunde
+   Stoppschild     : 1205 Autos, Verlust 652.8 s (rechts/gerade/links 645.6/652.0/663.7), Halte je Auto 8.56, laengste Schlange 169, harte Bremsungen 0, Beruehrungen 0, haengen geblieben 0, alles durch nach 2585 s, Durchsatz je Arm 414/428/416/421 pro Stunde
+5. Gleicher Seed, gleiches Ergebnis.
+   Kreisverkehr    : ja (487 Autos)
+   Ampel fest      : ja (487 Autos)
+   Ampel mit Fuehler: ja (487 Autos)
+   Ampel, Abbiegespur: ja (487 Autos)
+   Ampel, Spur+Fuehler: ja (487 Autos)
+   Stoppschild     : ja (487 Autos)

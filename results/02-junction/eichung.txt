@@ -1,0 +1,35 @@
+
+Kreisverkehr: Wie viele Autos kommen aus einer vollen Zufahrt hinein, wenn im Kreis vc Autos pro Stunde vorbeifahren?
+Handbuch: HCM 6 (2016) c = 1380 * exp(-0,00102 vc); NCHRP 572 (2007) c = 1130 * exp(-0,0010 vc).
+vc soll | vc ist | Modell | HCM 6 | NCHRP 572
+      0 |      0 |   1425 |  1380 |  1130
+    200 |    202 |   1116 |  1125 |   925
+    400 |    388 |    869 |   918 |   757
+    600 |    611 |    613 |   748 |   620
+    800 |    809 |    412 |   610 |   508
+   1000 |   1008 |    223 |   498 |   416
+
+Kreisverkehr, alle vier Zufahrten voll. Dann faehrt vor jeder Einfahrt so viel vorbei, wie hineinkommt.
+Handbuch: HCM 6 ergibt 686 je Einfahrt (q = 1380 * exp(-0,00102 q)), NCHRP 572 ergibt 612.
+   Abbieger 0.2/0.6/0.2: 626 je Stunde und Einfahrt
+   Abbieger 0/1/0: 631 je Stunde und Einfahrt
+
+Ampel: Abfluss bei Gruen, nur Geradeausfahrer. Handbuch (HCM): 1.900 Pkw je Stunde Gruen und Spur, also rund 1,9 s je Auto.
+   Abstand ab dem fuenften Auto: 2.01 s, das sind 1788 Autos je Stunde Gruen. Durchsatz bei 25 s Gruen von 60 s: 733 je Stunde und Arm.
+
+Ampel bei Dauergruen: Linksabbieger aus voller Zufahrt gegen vo Autos Gegenverkehr.
+Handbuch (HCM, Luecke 4,5 s, Folgezeit 2,5 s): c = vo * exp(-vo*4,5/3600) / (1 - exp(-vo*2,5/3600)).
+vo soll | vo ist | Modell | HCM
+    200 |    202 |   1140 |  1201
+    400 |    399 |    928 |  1000
+    600 |    571 |    755 |   832
+    800 |    807 |    526 |   690
+   1000 |   1011 |    339 |   572
+
+Stoppschild an allen Seiten: Abstand zweier Abfahrten aus einer vollen Zufahrt, nur Geradeausfahrer.
+Handbuch (HCM, Kyte u. a.): allein 3,9 s; Gegenueber auch voll 4,7 s; Querstrasse voll 5,8 s; alle vier voll: 7,0 bis 9,6 s.
+   nur ein Arm voll        : 3.88 s je Auto (927 je Stunde)
+   Arm und Gegenueber voll : 3.88 s je Auto (927 je Stunde)
+   Arm und Querstrasse voll: 6.05 s je Auto (595 je Stunde)
+   alle vier voll          : 7.22 s je Auto (498 je Stunde)
+   alle vier voll, mit Abbiegern (20/60/20): 436 je Stunde und Arm

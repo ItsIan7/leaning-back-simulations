@@ -1,0 +1,58 @@
+gleich 400 kreis 8.6 (p95 13.3, Schlange 1.1, nie stehen 97 %, >60s 0.0 %) | stopp 8.8 (p95 12.3, Schlange 1.6, nie stehen 88 %, >60s 0.0 %) | ampel 12.9 (p95 34.9, Schlange 4.1, nie stehen 56 %, >60s 0.0 %) | ampelF 6.8 (p95 16.8, Schlange 2.4, nie stehen 78 %, >60s 0.0 %) | ampelS 12.1 (p95 34.4, Schlange 4, nie stehen 58 %, >60s 0.0 %) | ampelSF 6.3 (p95 16.3, Schlange 2.3, nie stehen 79 %, >60s 0.0 %)
+gleich 1200 kreis 11.2 (p95 19.5, Schlange 3.4, nie stehen 84 %, >60s 0.0 %) | stopp 12.3 (p95 22.5, Schlange 4.5, nie stehen 51 %, >60s 0.0 %) | ampel 21 (p95 48.8, Schlange 9.8, nie stehen 38 %, >60s 2.1 %) | ampelF 14.4 (p95 33.6, Schlange 7.3, nie stehen 48 %, >60s 0.3 %) | ampelS 15.6 (p95 37.4, Schlange 7, nie stehen 49 %, >60s 0.0 %) | ampelSF 10.4 (p95 22.1, Schlange 4.2, nie stehen 58 %, >60s 0.0 %)
+gleich 1600 kreis 13.4 (p95 24.6, Schlange 5.3, nie stehen 74 %, >60s 0.0 %) | stopp 24.5 (p95 58.2, Schlange 12.3, nie stehen 17 %, >60s 4.7 %) | ampel 51.4 (p95 137.1, Schlange 26, nie stehen 18 %, >60s 31.7 %) | ampelF 47.1 (p95 131.1, Schlange 25.6, nie stehen 22 %, >60s 26.9 %) | ampelS 17.5 (p95 39.8, Schlange 8.3, nie stehen 45 %, >60s 0.1 %) | ampelSF 12.7 (p95 27.2, Schlange 6.4, nie stehen 52 %, >60s 0.0 %)
+gleich 1800 kreis 15.4 (p95 29.6, Schlange 7.1, nie stehen 66 %, >60s 0.1 %) | stopp 94.2 (p95 228.1, Schlange 37.5, nie stehen 3 %, >60s 57.1 %) | ampel 152.2 (p95 386, Schlange 60.4, nie stehen 6 %, >60s 72.0 %) | ampelF 159.2 (p95 412.5, Schlange 65.9, nie stehen 8 %, >60s 70.9 %) | ampelS 18.6 (p95 41.4, Schlange 9.1, nie stehen 43 %, >60s 0.3 %) | ampelSF 14.1 (p95 30.9, Schlange 7.6, nie stehen 49 %, >60s 0.0 %)
+gleich 2000 kreis 18.1 (p95 36.6, Schlange 9.2, nie stehen 56 %, >60s 0.4 %) | stopp 270.2 (p95 561.6, Schlange 86.3, nie stehen 1 %, >60s 88.9 %) | ampel 326.7 (p95 733.5, Schlange 108.1, nie stehen 3 %, >60s 88.1 %) | ampelF 333.3 (p95 779.9, Schlange 118.6, nie stehen 3 %, >60s 87.4 %) | ampelS 20.1 (p95 43.8, Schlange 10, nie stehen 40 %, >60s 0.7 %) | ampelSF 16.3 (p95 36.5, Schlange 9.4, nie stehen 45 %, >60s 0.2 %)
+gleich 2400 kreis 45.7 (p95 111.6, Schlange 26.4, nie stehen 23 %, >60s 25.3 %) | stopp 687.4 (p95 1336, Schlange 195.1, nie stehen 1 %, >60s 96.1 %) | ampel 737.3 (p95 1522.4, Schlange 212.5, nie stehen 1 %, >60s 95.6 %) | ampelF 745.2 (p95 1603.1, Schlange 230.7, nie stehen 1 %, >60s 95.2 %) | ampelS 25.5 (p95 55.8, Schlange 14.2, nie stehen 32 %, >60s 3.6 %) | ampelSF 24.6 (p95 56.1, Schlange 14.5, nie stehen 37 %, >60s 3.8 %)
+gleich 2600 kreis 119.9 (p95 275.7, Schlange 59.8, nie stehen 8 %, >60s 69.6 %) | stopp 883.6 (p95 1695.4, Schlange 238.3, nie stehen 1 %, >60s 96.8 %) | ampel 932 (p95 1856.3, Schlange 254.2, nie stehen 1 %, >60s 96.7 %) | ampelF 947.6 (p95 1934.6, Schlange 273.5, nie stehen 1 %, >60s 96.1 %) | ampelS 33 (p95 73.5, Schlange 19.7, nie stehen 24 %, >60s 10.4 %) | ampelSF 33.5 (p95 82.9, Schlange 20.3, nie stehen 31 %, >60s 10.5 %)
+gleich 2800 kreis 250.2 (p95 542.2, Schlange 114.2, nie stehen 4 %, >60s 87.3 %) | stopp 1093.1 (p95 2084.7, Schlange 289.6, nie stehen 0 %, >60s 97.5 %) | ampel 1134.4 (p95 2221.9, Schlange 306.6, nie stehen 1 %, >60s 97.5 %) | ampelF 1158.2 (p95 2353, Schlange 325.1, nie stehen 1 %, >60s 97.0 %) | ampelS 62.3 (p95 143, Schlange 32.5, nie stehen 11 %, >60s 41.4 %) | ampelSF 65.8 (p95 202.9, Schlange 48.8, nie stehen 20 %, >60s 32.2 %)
+ungleich 1600 kreis 13.6 (Haupt 13.8, Neben 12.7) | stopp 40.6 (Haupt 47.6, Neben 12.3) | ampel 68.9 (Haupt 74.5, Neben 45.1) | ampelF 46.6 (Haupt 45.7, Neben 50.3) | ampelSF 12.2 (Haupt 11.7, Neben 14.2)
+ungleich 2000 kreis 19.2 (Haupt 20.1, Neben 15.6) | stopp 415.4 (Haupt 516.1, Neben 13.5) | ampel 381.9 (Haupt 444.5, Neben 130.3) | ampelF 342.8 (Haupt 389.6, Neben 154.6) | ampelSF 15.4 (Haupt 13.7, Neben 22.2)
+tag 20000 kreis 11.3 (17 Uhr: 13.8, 3 Uhr: 7.6) | stopp 14.5 (17 Uhr: 27.3, 3 Uhr: 8) | ampel 26.4 (17 Uhr: 58.6, 3 Uhr: 11) | ampelF 20.6 (17 Uhr: 57, 3 Uhr: 4.1) | ampelSF 10.3 (17 Uhr: 12.9, 3 Uhr: 3.8)
+   Stunden am Tag mehr als Kreisverkehr: stopp 17.8
+   Stunden am Tag mehr als Kreisverkehr: ampel 83.9
+   Stunden am Tag mehr als Kreisverkehr: ampelF 51.7
+tag 25000 kreis 13.4 (17 Uhr: 18.7, 3 Uhr: 7.7) | stopp 214.1 (17 Uhr: 495.1, 3 Uhr: 7.9) | ampel 298.4 (17 Uhr: 652.8, 3 Uhr: 11.1) | ampelF 302.3 (17 Uhr: 652.2, 3 Uhr: 4.1) | ampelSF 12.1 (17 Uhr: 16.4, 3 Uhr: 3.8)
+   Stunden am Tag mehr als Kreisverkehr: stopp 1393.8
+   Stunden am Tag mehr als Kreisverkehr: ampel 1979.2
+   Stunden am Tag mehr als Kreisverkehr: ampelF 2006.3
+Autos je Kreuzung {
+  kreis: 1766838,
+  stopp: 1766838,
+  ampel: 1766838,
+  ampelF: 1766838,
+  ampelS: 1766838,
+  ampelSF: 1766838
+} Summe 10601028
+Laeufe je Kreuzung 848
+kLuecke2     kreis 8.5/11/14.2/30.4/644 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+sAllePaar    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.4/52.6/601.5/455 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aFuehler2    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.6/11.4/16.6/36.6/683 K vorn bei 1800 A vorn bei 2400 F<K bei 400
+abb10        kreis 8.5/11.3/15/41.4/626 | stopp 8.6/12.3/57.6/627.3/450 | ampel 12.9/19.2/50.8/461.5/478 | ampelSF 5.8/10.4/14.3/22.8/759 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+kLuecke32    kreis 8.6/11.7/16.8/74.7/598 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+sHalt        kreis 8.6/11.4/15.4/42.1/620 | stopp 9.9/14.4/96.5/720.1/434 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aFuehler5    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 5.9/10.2/15.5/27/692 K vorn bei 1800 A vorn bei 2400 F<K bei 400
+abb30        kreis 8.6/11.4/15.8/45.7/619 | stopp 8.9/12.3/47.4/589.7/457 | ampel 13.2/22.9/185.9/820.6/414 | ampelSF 6.7/10.5/13.9/27.6/633 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+kBlinker     kreis 8.6/11.8/16.8/82.7/595 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aKurz        kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 10.9/19.7/144.2/738.2/430 | ampelSF 6.3/10.5/14/23.1/703 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aFuehlerNah  kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 7.3/10.5/14.2/24.2/702 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+links0       kreis 7.5/9.7/12/17.4/722 | stopp 8.4/10.9/16.6/215.1/544 | ampel 11.7/15.5/19.1/35/648 | ampelSF 5.7/10.4/14.7/26.3/698 K vorn bei 1800 K vorn bei 2400 F<K bei 400
+kKlein       kreis 8.7/11.6/16/59.9/605 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aLang        kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 17/25.6/154.4/744.7/429 | ampelSF 6.2/10.5/14.2/25/643 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aStreng      kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 8.7/12.7/17.2/27.3/685 K vorn bei 1800 A vorn bei 2400 K<F bei 400
+v40          kreis 6.6/9.6/13.7/41.1/623 | stopp 7.1/11.2/84.7/686.2/436 | ampel 12.7/20.4/153.8/742.5/433 | ampelSF 5.3/9.9/14.1/25.3/689 K vorn bei 1800 A vorn bei 2400 F<K bei 400
+kGross       kreis 8.3/11.1/14.7/33.8/635 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aKeinRot     kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 15.1/23.7/179.9/806.1/422 | ampelSF 6.6/11.3/15.4/26.3/698 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aSpur30      kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.2/10.5/14.4/26.3/662 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+v60          kreis 10.5/13.1/17.1/44.1/619 | stopp 10.5/14/81.3/682.9/441 | ampel 14.1/21.7/135.8/728.8/434 | ampelSF 7.2/11.2/14.7/23.9/707 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+sKnapp       kreis 8.6/11.4/15.4/42.1/620 | stopp 8.6/11/18.5/336.4/515 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aLuecke2     kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/20.2/79.6/579.8/456 | ampelSF 6.3/10.4/14.1/23.4/700 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aSpur120     kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.4/14/23.9/735 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+traege       kreis 9.3/13.2/22/223.4/545 | stopp 10/15.4/200/869.7/409 | ampel 14.5/27.6/299/971.4/398 | ampelSF 7.1/12.8/21.3/52.9/621 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+sVorsicht    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.9/15.4/265.9/980.4/391 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aLuecke36    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 13.4/24.9/266/938.4/400 | ampelSF 6.3/10.6/14.3/25.5/696 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+flott        kreis 8.3/10.7/13.7/24.5/665 | stopp 8.1/11.4/42.7/595.5/454 | ampel 12.8/19.7/113.7/672.6/447 | ampelSF 5.8/9.6/12.4/19.9/728 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+sKeinPaar    kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.8/133.7/768.6/427 | ampel 13.3/21.4/137.6/727.7/427 | ampelSF 6.3/10.5/14.1/24/697 A vorn bei 1800 A vorn bei 2400 F<K bei 400
+aRaeum       kreis 8.6/11.4/15.4/42.1/620 | stopp 8.8/12.6/77.9/676/439 | ampel 14.6/25/248.7/885.1/404 | ampelSF 8/12.7/17.3/27.5/689 K vorn bei 1800 A vorn bei 2400 K<F bei 400
+Varianten 29 Kreis vor Stopp und Ampel bei 1800: 29 bei 2400: 29 []
+Basis {"kreis":[8.6,11.4,15.4,42.1,620],"stopp":[8.8,12.6,77.9,676,439],"ampel":[13.3,21.4,137.6,727.7,427],"ampelF":[6.8,15,148.4,748.7,424],"ampelS":[12.3,15.8,18.7,25.2,714],"ampelSF":[6.3,10.5,14.1,24,697]}
