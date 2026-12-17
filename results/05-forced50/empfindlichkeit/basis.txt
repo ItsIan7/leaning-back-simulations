@@ -1,0 +1,81 @@
+Folge 5: Laeufe zur erzwungenen 50-%-Quote. 20000 Spieler, Streuung des Koennens 250, 20 Siege je Liga, Zufall bei der Suche 30, Wissen des Systems ungenau um 0 Punkte, Startwert 2026 (Aufstieg 4711).
+
+== ehrlich (Einschwingen 400 Runden)
+   Siegquote zwischen 45 und 55 %:
+     nach  100 Spielen: 77.2 % der Spieler (darunter 11.4 %, darueber 11.4 %); reine Muenze: 72.9 %; 1 % der Spieler unter 39.0 %, 1 % ueber 61.0 %; niedrigste 32.0 %, hoechste 67.0 %
+     nach  300 Spielen: 97.6 % der Spieler (darunter 1.2 %, darueber 1.2 %); reine Muenze: 92.7 %; 1 % der Spieler unter 44.7 %, 1 % ueber 55.3 %; niedrigste 41.3 %, hoechste 59.3 %
+     nach 1000 Spielen: 100.0 % der Spieler (darunter 0.0 %, darueber 0.0 %); reine Muenze: 99.9 %; 1 % der Spieler unter 47.6 %, 1 % ueber 52.4 %; niedrigste 46.0 %, hoechste 53.8 %
+   Nach einem Block aus 20 Spielen, Siege im naechsten Block (Faelle):
+     nach  6 von 20: 10.16 Siege im Mittel; hoechstens 8 Siege in 22.6 %, mindestens 12 in 27.1 % der Faelle (34409 Faelle)
+     nach  8 von 20: 10.07 Siege im Mittel; hoechstens 8 Siege in 23.7 %, mindestens 12 in 25.8 % der Faelle (118727 Faelle)
+     nach 10 von 20: 9.99 Siege im Mittel; hoechstens 8 Siege in 24.8 %, mindestens 12 in 24.6 % der Faelle (175398 Faelle)
+     nach 12 von 20: 9.92 Siege im Mittel; hoechstens 8 Siege in 25.9 %, mindestens 12 in 23.4 % der Faelle (118294 Faelle)
+     nach 13 von 20: 9.88 Siege im Mittel; hoechstens 8 Siege in 26.6 %, mindestens 12 in 23.2 % der Faelle (71429 Faelle)
+     nach 14 von 20: 9.85 Siege im Mittel; hoechstens 8 Siege in 27.0 %, mindestens 12 in 22.8 % der Faelle (34600 Faelle)
+     nach 15 von 20: 9.82 Siege im Mittel; hoechstens 8 Siege in 27.6 %, mindestens 12 in 22.4 % der Faelle (13369 Faelle)
+     nach 16 von 20: 9.79 Siege im Mittel; hoechstens 8 Siege in 27.6 %, mindestens 12 in 21.3 % der Faelle (3987 Faelle)
+     nach mindestens 14 von 20: 9.83 Siege im Mittel (52994 Faelle)
+   Wahre Siegchance des staerkeren Teams: im Mittel 55.6 %; mindestens 55 % in 48.3 %, mindestens 60 % in 15.6 %, mindestens 70 % in 0.31 %, mindestens 80 % in 0.000 % der Spiele
+   Was der Rang noch ueber das Koennen sagt:
+     nach    0 Spielen: Steigung 1.003, Korrelation 0.949, in der richtigen Liga 62.9 %, zwei Ligen oder mehr daneben 1.00 %
+     nach  100 Spielen: Steigung 1.003, Korrelation 0.948, in der richtigen Liga 62.6 %, zwei Ligen oder mehr daneben 0.88 %
+     nach  300 Spielen: Steigung 1.003, Korrelation 0.949, in der richtigen Liga 62.4 %, zwei Ligen oder mehr daneben 0.92 %
+     nach 1000 Spielen: Steigung 1.003, Korrelation 0.949, in der richtigen Liga 62.8 %, zwei Ligen oder mehr daneben 0.85 %
+
+== ausgleich (auf dem Papier gleich) (Einschwingen 0 Runden)
+   Siegquote zwischen 45 und 55 %:
+     nach  100 Spielen: 72.6 % der Spieler (darunter 13.7 %, darueber 13.7 %); reine Muenze: 72.9 %; 1 % der Spieler unter 39.0 %, 1 % ueber 62.0 %; niedrigste 28.0 %, hoechste 69.0 %
+     nach  300 Spielen: 93.2 % der Spieler (darunter 3.3 %, darueber 3.5 %); reine Muenze: 92.7 %; 1 % der Spieler unter 43.3 %, 1 % ueber 56.7 %; niedrigste 39.0 %, hoechste 61.3 %
+     nach 1000 Spielen: 99.9 % der Spieler (darunter 0.1 %, darueber 0.1 %); reine Muenze: 99.9 %; 1 % der Spieler unter 46.4 %, 1 % ueber 53.6 %; niedrigste 43.0 %, hoechste 57.2 %
+   Nach einem Block aus 20 Spielen, Siege im naechsten Block (Faelle):
+     nach  6 von 20: 9.98 Siege im Mittel; hoechstens 8 Siege in 25.4 %, mindestens 12 in 24.8 % der Faelle (36230 Faelle)
+     nach  8 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.1 %, mindestens 12 in 25.3 % der Faelle (117420 Faelle)
+     nach 10 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.2 %, mindestens 12 in 25.2 % der Faelle (173235 Faelle)
+     nach 12 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.1 %, mindestens 12 in 25.1 % der Faelle (117571 Faelle)
+     nach 13 von 20: 10.01 Siege im Mittel; hoechstens 8 Siege in 25.0 %, mindestens 12 in 25.2 % der Faelle (72654 Faelle)
+     nach 14 von 20: 9.98 Siege im Mittel; hoechstens 8 Siege in 25.7 %, mindestens 12 in 25.1 % der Faelle (36349 Faelle)
+     nach 15 von 20: 10.03 Siege im Mittel; hoechstens 8 Siege in 25.0 %, mindestens 12 in 25.5 % der Faelle (14399 Faelle)
+     nach 16 von 20: 9.98 Siege im Mittel; hoechstens 8 Siege in 25.5 %, mindestens 12 in 24.6 % der Faelle (4466 Faelle)
+     nach mindestens 14 von 20: 10.00 Siege im Mittel (56438 Faelle)
+   Wahre Siegchance des staerkeren Teams: im Mittel 50.7 %; mindestens 55 % in 0.7 %, mindestens 60 % in 0.1 %, mindestens 70 % in 0.00 %, mindestens 80 % in 0.000 % der Spiele
+   Was der Rang noch ueber das Koennen sagt:
+     nach    0 Spielen: Steigung 1.004, Korrelation 0.949, in der richtigen Liga 63.3 %, zwei Ligen oder mehr daneben 0.88 %
+     nach  100 Spielen: Steigung 0.962, Korrelation 0.910, in der richtigen Liga 53.4 %, zwei Ligen oder mehr daneben 3.79 %
+     nach  300 Spielen: Steigung 0.884, Korrelation 0.836, in der richtigen Liga 42.1 %, zwei Ligen oder mehr daneben 10.72 %
+     nach 1000 Spielen: Steigung 0.663, Korrelation 0.627, in der richtigen Liga 29.9 %, zwei Ligen oder mehr daneben 26.80 %
+
+== ausgleich (ohne Papier-Grenze) (Einschwingen 0 Runden)
+   Siegquote zwischen 45 und 55 %:
+     nach  100 Spielen: 73.2 % der Spieler (darunter 13.5 %, darueber 13.4 %); reine Muenze: 72.9 %; 1 % der Spieler unter 38.0 %, 1 % ueber 62.0 %; niedrigste 32.0 %, hoechste 70.0 %
+     nach  300 Spielen: 92.7 % der Spieler (darunter 3.6 %, darueber 3.7 %); reine Muenze: 92.7 %; 1 % der Spieler unter 43.3 %, 1 % ueber 56.7 %; niedrigste 39.7 %, hoechste 60.7 %
+     nach 1000 Spielen: 99.8 % der Spieler (darunter 0.1 %, darueber 0.1 %); reine Muenze: 99.9 %; 1 % der Spieler unter 46.3 %, 1 % ueber 53.7 %; niedrigste 43.6 %, hoechste 56.9 %
+   Nach einem Block aus 20 Spielen, Siege im naechsten Block (Faelle):
+     nach  6 von 20: 10.01 Siege im Mittel; hoechstens 8 Siege in 25.1 %, mindestens 12 in 25.2 % der Faelle (36200 Faelle)
+     nach  8 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.1 %, mindestens 12 in 25.1 % der Faelle (118065 Faelle)
+     nach 10 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.2 %, mindestens 12 in 25.0 % der Faelle (172735 Faelle)
+     nach 12 von 20: 10.02 Siege im Mittel; hoechstens 8 Siege in 25.1 %, mindestens 12 in 25.4 % der Faelle (117407 Faelle)
+     nach 13 von 20: 10.00 Siege im Mittel; hoechstens 8 Siege in 25.2 %, mindestens 12 in 25.1 % der Faelle (72359 Faelle)
+     nach 14 von 20: 9.99 Siege im Mittel; hoechstens 8 Siege in 25.3 %, mindestens 12 in 25.2 % der Faelle (36137 Faelle)
+     nach 15 von 20: 9.98 Siege im Mittel; hoechstens 8 Siege in 25.5 %, mindestens 12 in 25.0 % der Faelle (14456 Faelle)
+     nach 16 von 20: 9.95 Siege im Mittel; hoechstens 8 Siege in 25.7 %, mindestens 12 in 24.0 % der Faelle (4642 Faelle)
+     nach mindestens 14 von 20: 9.99 Siege im Mittel (56530 Faelle)
+   Wahre Siegchance des staerkeren Teams: im Mittel 50.2 %; mindestens 55 % in 0.0 %, mindestens 60 % in 0.0 %, mindestens 70 % in 0.00 %, mindestens 80 % in 0.000 % der Spiele
+   Was der Rang noch ueber das Koennen sagt:
+     nach    0 Spielen: Steigung 1.004, Korrelation 0.949, in der richtigen Liga 63.3 %, zwei Ligen oder mehr daneben 0.88 %
+     nach  100 Spielen: Steigung 0.966, Korrelation 0.914, in der richtigen Liga 53.9 %, zwei Ligen oder mehr daneben 3.30 %
+     nach  300 Spielen: Steigung 0.896, Korrelation 0.847, in der richtigen Liga 44.4 %, zwei Ligen oder mehr daneben 9.35 %
+     nach 1000 Spielen: Steigung 0.687, Korrelation 0.650, in der richtigen Liga 30.7 %, zwei Ligen oder mehr daneben 24.59 %
+
+== Eine ganze Liga zu tief eingestuft (1000 Spieler aus Silver bis Platinum)
+   ehrlich: Liga 154 Punkte breit
+     erste 100 Spiele: 52.9 Siege (wahre Siegchance im Mittel 53.0 %); Mitspieler minus Gegner im wahren Koennen 0.2 Punkte
+     Abstand zum echten Rang in Ligen (Mittel / Median): nach 100: 0.67 / 0.67; nach 200: 0.47 / 0.48; nach 400: 0.22 / 0.22; nach 1000: 0.08 / 0.08
+     einmal am echten Rang angekommen (bis auf eine halbe Division): bis 100: 17.5 %; bis 200: 45.3 %; bis 400: 79.6 %; bis 1000: 98.5 %; Median 217 Spiele
+   ausgleich (auf dem Papier gleich): Liga 155 Punkte breit
+     erste 100 Spiele: 50.1 Siege (wahre Siegchance im Mittel 50.0 %); Mitspieler minus Gegner im wahren Koennen -27.6 Punkte
+     Abstand zum echten Rang in Ligen (Mittel / Median): nach 100: 0.95 / 0.96; nach 200: 0.92 / 0.91; nach 400: 0.85 / 0.86; nach 1000: 0.72 / 0.67
+     einmal am echten Rang angekommen (bis auf eine halbe Division): bis 100: 9.1 %; bis 200: 24.1 %; bis 400: 42.2 %; bis 1000: 63.7 %; Median 534 Spiele
+   ausgleich (ohne Papier-Grenze): Liga 155 Punkte breit
+     erste 100 Spiele: 49.8 Siege (wahre Siegchance im Mittel 50.0 %); Mitspieler minus Gegner im wahren Koennen -27.8 Punkte
+     Abstand zum echten Rang in Ligen (Mittel / Median): nach 100: 0.95 / 0.94; nach 200: 0.90 / 0.91; nach 400: 0.77 / 0.75; nach 1000: 0.54 / 0.57
+     einmal am echten Rang angekommen (bis auf eine halbe Division): bis 100: 8.7 %; bis 200: 22.1 %; bis 400: 44.0 %; bis 1000: 68.8 %; Median 484 Spiele
