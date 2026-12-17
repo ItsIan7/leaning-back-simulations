@@ -1,0 +1,20 @@
+Folge 4, Zusatzmessungen. 40000 Spieler, Streuung des Koennens 250, 400 Runden Einschwingen. Modell unveraendert.
+
+1. NACH EINER SIEGESSERIE (3 oder mehr Siege in Folge), 200 Spiele je Spieler
+   System            | solche Momente je Spieler | naechstes Spiel verloren | naechste drei alle verloren | zum Vergleich: drei Niederlagen in Folge ab irgendeinem Spiel
+   ehrlich           |  24.6 | 50.3 % | 12.6 % (1 von 7.9) | 12.4 %
+   bremse            |  22.9 | 56.6 % | 13.8 % (1 von 7.2) | 11.9 %
+   bremse hart (150) |  19.0 | 72.0 % | 17.2 % (1 von 5.8) | 10.6 %
+   fuenfzig          |  22.7 | 55.7 % | 14.0 % (1 von 7.1) | 11.4 %
+   verlierer         |  26.5 | 45.3 % | 11.5 % (1 von 8.7) | 13.4 %
+
+2. EINE LIGA ZU TIEF (je 1000 Spieler aus Silver bis Platinum, Wertung auf Koennen minus eine Liga gesetzt)
+   System            | Siege in den ersten 100 Spielen | davon gebremste Spiele | Rueckstand nach 100 Spielen (Ligen) | nach 200 Spielen | Spiele bis zur Ankunft: Median, 90 %
+   ehrlich           | 53.2 | 0.0 | 0.64 | 0.42 | 206, 531
+   bremse            | 55.2 | 14.9 | 0.46 | 0.19 | 139, 294
+   bremse hart (150) | 58.6 | 15.6 | 0.13 | 0.04 | 76, 126
+   fuenfzig          | 55.6 | 15.5 | 0.42 | 0.17 | 134, 282
+   verlierer         | 55.8 | 8.9 | 0.39 | 0.16 | 119, 266
+   Angekommen heisst: Wertung hoechstens eine halbe Division unter dem Koennen.
+
+Laufzeit 113 s.

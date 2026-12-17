@@ -1,0 +1,584 @@
+{
+ "n": 20000,
+ "sigma": 250,
+ "steps": 20,
+ "burn": 400,
+ "rows": [
+  {
+   "name": "Hauptlauf",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.43435393042656245,
+     "streak7": 0.28185,
+     "detected": 0.11675,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.44307343448882486,
+     "streak7": 0.2067,
+     "detected": 0.16245,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.45285437631737,
+     "streak7": 0.4169,
+     "detected": 0.186,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "anderer Zufall (Startwert 7)",
+   "k": 15.525255382584096,
+   "tier": 156.7609162635014,
+   "streak7": 0.31225,
+   "streak10": 0.04325,
+   "after3Losses": 0.5027186698360615,
+   "after3Wins": 0.4966491951728778,
+   "carryGap": 135.62803512238457,
+   "carry": 0.5389577627677122,
+   "lossMates": -0.17844362065425298,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4347737809094567,
+     "streak7": 0.2831,
+     "detected": 0.11595,
+     "falseAlarm": 0.0479
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4428237092866478,
+     "streak7": 0.2111,
+     "detected": 0.16425,
+     "falseAlarm": 0.0479
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.4530735522488183,
+     "streak7": 0.4255,
+     "detected": 0.1772,
+     "falseAlarm": 0.04985
+    }
+   ]
+  },
+  {
+   "name": "anderer Zufall (Startwert 8)",
+   "k": 15.525255382584096,
+   "tier": 155.31077108613945,
+   "streak7": 0.30955,
+   "streak10": 0.042,
+   "after3Losses": 0.5025315215260991,
+   "after3Wins": 0.4977539377554896,
+   "carryGap": 138.4760128104477,
+   "carry": 0.5397723955076121,
+   "lossMates": -0.1806051998887177,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4340208810427929,
+     "streak7": 0.28475,
+     "detected": 0.12115,
+     "falseAlarm": 0.04965
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.44256512359088973,
+     "streak7": 0.21195,
+     "detected": 0.1685,
+     "falseAlarm": 0.0495
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.45234555432410567,
+     "streak7": 0.42515,
+     "detected": 0.1729,
+     "falseAlarm": 0.04865
+    }
+   ]
+  },
+  {
+   "name": "Koennen enger (150)",
+   "k": 9.638122043227275,
+   "tier": 96.56441376719617,
+   "streak7": 0.31045,
+   "streak10": 0.0407,
+   "after3Losses": 0.5030586901465316,
+   "after3Wins": 0.4976402983249786,
+   "carryGap": 79.3049586775824,
+   "carry": 0.5228099583157089,
+   "lossMates": -0.1654700221797979,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.45020200897742374,
+     "streak7": 0.295,
+     "detected": 0.0942,
+     "falseAlarm": 0.04715
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4563790502942875,
+     "streak7": 0.23325,
+     "detected": 0.1273,
+     "falseAlarm": 0.04865
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.46237530104690794,
+     "streak7": 0.3958,
+     "detected": 0.1474,
+     "falseAlarm": 0.04995
+    }
+   ]
+  },
+  {
+   "name": "Koennen weiter (400)",
+   "k": 24.368001629977734,
+   "tier": 242.9575247511243,
+   "streak7": 0.30935,
+   "streak10": 0.0394,
+   "after3Losses": 0.5047948242171464,
+   "after3Wins": 0.49473803140952555,
+   "carryGap": 220.61506287355377,
+   "carry": 0.563158940496695,
+   "lossMates": -0.18650895297914322,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4155861605035382,
+     "streak7": 0.2691,
+     "detected": 0.1541,
+     "falseAlarm": 0.0493
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.426130456701845,
+     "streak7": 0.18385,
+     "detected": 0.21985,
+     "falseAlarm": 0.04965
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.4421001560796372,
+     "streak7": 0.44595,
+     "detected": 0.22645,
+     "falseAlarm": 0.04755
+    }
+   ]
+  },
+  {
+   "name": "12 Siege je Liga (groessere Schritte)",
+   "k": 26.77256123118688,
+   "tier": 161.77090717538363,
+   "streak7": 0.30505,
+   "streak10": 0.0377,
+   "after3Losses": 0.50416955222902,
+   "after3Wins": 0.4946170295370091,
+   "carryGap": 133.82690962103612,
+   "carry": 0.5384424628850395,
+   "lossMates": -0.2768564486384892,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4152473454987186,
+     "streak7": 0.2667,
+     "detected": 0.14915,
+     "falseAlarm": 0.0467
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.42549089180911176,
+     "streak7": 0.185,
+     "detected": 0.2117,
+     "falseAlarm": 0.04985
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.4412269064670955,
+     "streak7": 0.44505,
+     "detected": 0.2311,
+     "falseAlarm": 0.04745
+    }
+   ]
+  },
+  {
+   "name": "30 Siege je Liga (kleinere Schritte)",
+   "k": 10.17502578052884,
+   "tier": 151.99970505228592,
+   "streak7": 0.31785,
+   "streak10": 0.0452,
+   "after3Losses": 0.5018352344636856,
+   "after3Wins": 0.4992801946630558,
+   "carryGap": 138.24631657121026,
+   "carry": 0.5397067012396454,
+   "lossMates": -0.12401907122727969,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4462414383425285,
+     "streak7": 0.295,
+     "detected": 0.10775,
+     "falseAlarm": 0.049
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.45344785018408834,
+     "streak7": 0.2254,
+     "detected": 0.14045,
+     "falseAlarm": 0.04905
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.45989776555038536,
+     "streak7": 0.4041,
+     "detected": 0.14885,
+     "falseAlarm": 0.0486
+    }
+   ]
+  },
+  {
+   "name": "Lobby enger (10)",
+   "k": 15.525255382584096,
+   "tier": 155.27420883186232,
+   "streak7": 0.31155,
+   "streak10": 0.0417,
+   "after3Losses": 0.5023667274252578,
+   "after3Wins": 0.49722413003663,
+   "carryGap": 136.06556069546303,
+   "carry": 0.5390829257922816,
+   "lossMates": -0.17996541108835948,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.42903484460393265,
+     "streak7": 0.27785,
+     "detected": 0.13665,
+     "falseAlarm": 0.04985
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4367927464418725,
+     "streak7": 0.20265,
+     "detected": 0.19025,
+     "falseAlarm": 0.04985
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.4472660724087208,
+     "streak7": 0.43985,
+     "detected": 0.20025,
+     "falseAlarm": 0.0498
+    }
+   ]
+  },
+  {
+   "name": "Lobby weiter (60)",
+   "k": 15.525255382584096,
+   "tier": 155.80685324739764,
+   "streak7": 0.31645,
+   "streak10": 0.0396,
+   "after3Losses": 0.5028982785858034,
+   "after3Wins": 0.4966034161794964,
+   "carryGap": 137.41375451693887,
+   "carry": 0.5394685728006297,
+   "lossMates": -0.17911585071513786,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.44008806291032293,
+     "streak7": 0.29155,
+     "detected": 0.1109,
+     "falseAlarm": 0.0495
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.44849282358858833,
+     "streak7": 0.2238,
+     "detected": 0.15275,
+     "falseAlarm": 0.0495
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.45758440926776,
+     "streak7": 0.403,
+     "detected": 0.15915,
+     "falseAlarm": 0.0489
+    }
+   ]
+  },
+  {
+   "name": "Eingriff ab Serie 2",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.45010710602022636,
+     "streak7": 0.26125,
+     "detected": 0.11655,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4556041800361516,
+     "streak7": 0.21975,
+     "detected": 0.15025,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.46218967516453346,
+     "streak7": 0.41545,
+     "detected": 0.1346,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "Eingriff ab Serie 5",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4044912682073866,
+     "streak7": 0.2972,
+     "detected": 0.05655,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.415631291995554,
+     "streak7": 0.2309,
+     "detected": 0.0602,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.42990130670979276,
+     "streak7": 0.39395,
+     "detected": 0.1093,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "Papier genau gleich (tol 0)",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4970419991002,
+     "streak7": 0.31315,
+     "detected": 0.0454,
+     "falseAlarm": 0.0454
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4970419991002,
+     "streak7": 0.31315,
+     "detected": 0.0454,
+     "falseAlarm": 0.0454
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.5029624408944624,
+     "streak7": 0.31315,
+     "detected": 0.0454,
+     "falseAlarm": 0.0454
+    }
+   ]
+  },
+  {
+   "name": "Papier lockerer (tol 20)",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.42000834546919236,
+     "streak7": 0.2795,
+     "detected": 0.14295,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4281407615221494,
+     "streak7": 0.19135,
+     "detected": 0.21095,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.43953928949261345,
+     "streak7": 0.4595,
+     "detected": 0.2434,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "Papier egal (tol 60)",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.409097141897573,
+     "streak7": 0.2763,
+     "detected": 0.15385,
+     "falseAlarm": 0.0454
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4183335806824486,
+     "streak7": 0.1741,
+     "detected": 0.2506,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.42993164949843793,
+     "streak7": 0.47975,
+     "detected": 0.30015,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "System kennt Koennen ungenau (50)",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.4426870208691774,
+     "streak7": 0.2879,
+     "detected": 0.1046,
+     "falseAlarm": 0.0454
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.4502351869132166,
+     "streak7": 0.22055,
+     "detected": 0.14445,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.45904748376459065,
+     "streak7": 0.40745,
+     "detected": 0.16585,
+     "falseAlarm": 0.0478
+    }
+   ]
+  },
+  {
+   "name": "System kennt Koennen ungenau (150)",
+   "k": 15.525255382584096,
+   "tier": 154.9015896701681,
+   "streak7": 0.31315,
+   "streak10": 0.04285,
+   "after3Losses": 0.5038075586179791,
+   "after3Wins": 0.4955782459113357,
+   "carryGap": 134.66678689355945,
+   "carry": 0.5386827610722824,
+   "lossMates": -0.17916937178318065,
+   "topLower": 1,
+   "rigs": [
+    {
+     "rig": "bremse",
+     "hurtChance": 0.46088157822302395,
+     "streak7": 0.2961,
+     "detected": 0.082,
+     "falseAlarm": 0.0454
+    },
+    {
+     "rig": "fuenfzig",
+     "hurtChance": 0.46499531747666734,
+     "streak7": 0.2451,
+     "detected": 0.1071,
+     "falseAlarm": 0.0487
+    },
+    {
+     "rig": "verlierer",
+     "hurtChance": 0.47487216177269026,
+     "streak7": 0.3718,
+     "detected": 0.1154,
+     "falseAlarm": 0.0478
+    }
+   ]
+  }
+ ]
+}

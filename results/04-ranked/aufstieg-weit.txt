@@ -1,0 +1,2 @@
+sigma 250 k 15.5 Liga 156 Siege in 100: 53.2 Rueckstand nach 100: 0.64 Median Ankunft: 206
+sigma 400 k 24.4 Liga 244 Siege in 100: 54.5 Rueckstand nach 100: 0.52 Median Ankunft: 169

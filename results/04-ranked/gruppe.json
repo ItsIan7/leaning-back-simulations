@@ -1,0 +1,208 @@
+{
+ "params": {
+  "n": 40000,
+  "sigma": 250,
+  "burn": 400,
+  "games": 200
+ },
+ "pooled": [
+  {
+   "system": "bremse",
+   "size": 1,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 40000,
+   "threshold": 0.29411764705882354,
+   "falseAlarm": 0.04625,
+   "detected": 0.1118
+  },
+  {
+   "system": "bremse",
+   "size": 1,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 40000,
+   "threshold": 0.36363636363636365,
+   "falseAlarm": 0.046875,
+   "detected": 0.035425
+  },
+  {
+   "system": "bremse",
+   "size": 1,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 40000,
+   "threshold": 0.6,
+   "falseAlarm": 0.048825,
+   "detected": 0.014675
+  },
+  {
+   "system": "bremse",
+   "size": 10,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 4000,
+   "threshold": 0.4434782608695652,
+   "falseAlarm": 0.0495,
+   "detected": 0.628
+  },
+  {
+   "system": "bremse",
+   "size": 10,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 4000,
+   "threshold": 0.45387453874538747,
+   "falseAlarm": 0.04975,
+   "detected": 0.019
+  },
+  {
+   "system": "bremse",
+   "size": 10,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 4000,
+   "threshold": 0.5324427480916031,
+   "falseAlarm": 0.04975,
+   "detected": 0.0005
+  },
+  {
+   "system": "bremse",
+   "size": 100,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 400,
+   "threshold": 0.4808459696727853,
+   "falseAlarm": 0.05,
+   "detected": 1
+  },
+  {
+   "system": "bremse",
+   "size": 100,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 400,
+   "threshold": 0.48753462603878117,
+   "falseAlarm": 0.05,
+   "detected": 0.0025
+  },
+  {
+   "system": "bremse",
+   "size": 100,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 400,
+   "threshold": 0.5077503974562798,
+   "falseAlarm": 0.0475,
+   "detected": 0
+  },
+  {
+   "system": "verlierer",
+   "size": 1,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 40000,
+   "threshold": 0.29411764705882354,
+   "falseAlarm": 0.04625,
+   "detected": 0.014475
+  },
+  {
+   "system": "verlierer",
+   "size": 1,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 40000,
+   "threshold": 0.36363636363636365,
+   "falseAlarm": 0.046875,
+   "detected": 0.13105
+  },
+  {
+   "system": "verlierer",
+   "size": 1,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 40000,
+   "threshold": 0.6,
+   "falseAlarm": 0.048825,
+   "detected": 0.1849
+  },
+  {
+   "system": "verlierer",
+   "size": 10,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 4000,
+   "threshold": 0.4434782608695652,
+   "falseAlarm": 0.0495,
+   "detected": 0.00075
+  },
+  {
+   "system": "verlierer",
+   "size": 10,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 4000,
+   "threshold": 0.45387453874538747,
+   "falseAlarm": 0.04975,
+   "detected": 0.508
+  },
+  {
+   "system": "verlierer",
+   "size": 10,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 4000,
+   "threshold": 0.5324427480916031,
+   "falseAlarm": 0.04975,
+   "detected": 0.7515
+  },
+  {
+   "system": "verlierer",
+   "size": 100,
+   "rule": "Siegquote nach 3 Siegen zu niedrig",
+   "groups": 400,
+   "threshold": 0.4808459696727853,
+   "falseAlarm": 0.05,
+   "detected": 0
+  },
+  {
+   "system": "verlierer",
+   "size": 100,
+   "rule": "Siegquote nach 3 Niederlagen zu niedrig",
+   "groups": 400,
+   "threshold": 0.48753462603878117,
+   "falseAlarm": 0.05,
+   "detected": 1
+  },
+  {
+   "system": "verlierer",
+   "size": 100,
+   "rule": "Serie setzt sich zu oft fort",
+   "groups": 400,
+   "threshold": 0.5077503974562798,
+   "falseAlarm": 0.0475,
+   "detected": 1
+  }
+ ],
+ "sides": [
+  {
+   "system": "bremse",
+   "riggedShare": 0.70070375,
+   "hurtShare": 0.350351875,
+   "hurtWin": 0.425563228397165,
+   "favShare": 0.350351875,
+   "favWin": 0.574436771602835,
+   "noneShare": 0.29929625
+  },
+  {
+   "system": "verlierer",
+   "riggedShare": 0.94634125,
+   "hurtShare": 0.473170625,
+   "hurtWin": 0.43512316513731175,
+   "favShare": 0.473170625,
+   "favWin": 0.5648768348626882,
+   "noneShare": 0.05365875
+  }
+ ],
+ "under": [
+  {
+   "system": "bremse",
+   "selfHurt": 14.871,
+   "hurtTeam": 15.615,
+   "favTeam": 54.283,
+   "wins": 55.186
+  },
+  {
+   "system": "verlierer",
+   "selfHurt": 8.92,
+   "hurtTeam": 14.317,
+   "favTeam": 80.603,
+   "wins": 55.826
+  }
+ ]
+}

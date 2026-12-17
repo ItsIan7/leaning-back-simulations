@@ -1,0 +1,65 @@
+Grundwerte: Streuung Koennen 250, k 15.53, erwartete Streuung Wertung minus Koennen 82.1, Liga rund 155 Punkte.
+1. Aufteilungen: 126 Stueck, jede mit zehn verschiedenen Spielern, Spieler 0 in Team A.
+   ok     126 Aufteilungen, 126 verschiedene
+2. Jede Runde: jeder Spieler genau ein Spiel, Summe der Wertungen bleibt gleich (alle vier Systeme, 50 Runden).
+   ok     ehrlich  : Fehler 0, Summe der Wertungen verschoben um 2.7e-12
+   ok     bremse   : Fehler 0, Summe der Wertungen verschoben um 2.8e-11
+   ok     fuenfzig : Fehler 0, Summe der Wertungen verschoben um 2.2e-11
+   ok     verlierer: Fehler 0, Summe der Wertungen verschoben um 7.3e-12
+3. Gleicher Startwert, gleiches Ergebnis.
+   ok     zwei Laeufe mit demselben Startwert stimmen in jeder Wertung ueberein
+4. Ein Spieler, der d Punkte besser ist als neun gleich starke, gewinnt nach Formel 1 / (1 + 10^(-d/2000)).
+   ok     d =    0: 50.00 %, Formel 50.00 %
+   ok     d =  100: 52.88 %, Formel 52.88 %
+   ok     d =  300: 58.55 %, Formel 58.55 %
+   ok     d = 1000: 75.97 %, Formel 75.97 %
+5. Alle gleich stark (Streuung 0): Jedes Spiel ist ein Muenzwurf. Serien gegen die genaue Rechnung (20.000 Spieler, 100 Spiele). Erlaubt: 4 Standardfehler.
+   ok     mindestens  5 Niederlagen in Folge: 80.63 %, genau 81.01 % (Abstand 1.4 Standardfehler)
+   ok     mindestens  7 Niederlagen in Folge: 31.47 %, genau 31.75 % (Abstand 0.9 Standardfehler)
+   ok     mindestens 10 Niederlagen in Folge: 4.44 %, genau 4.41 % (Abstand 0.1 Standardfehler)
+   ok     Team A gewinnt 50.01 % von 200000 Spielen
+6. Das Spiel haelt, was die wahre Siegchance verspricht (ehrlich, 300 Runden, nach Siegchance in Faecher sortiert). Erlaubt: 4 Standardfehler.
+   ok     Fach 20-30 %: 926 Spiele, erwartet 28.27 %, gewonnen 26.03 %
+   ok     Fach 30-40 %: 46020 Spiele, erwartet 37.15 %, gewonnen 37.34 %
+   ok     Fach 40-50 %: 252727 Spiele, erwartet 45.73 %, gewonnen 45.78 %
+   ok     Fach 50-60 %: 252923 Spiele, erwartet 54.27 %, gewonnen 54.39 %
+   ok     Fach 60-70 %: 46479 Spiele, erwartet 62.84 %, gewonnen 62.51 %
+   ok     Fach 70-80 %: 924 Spiele, erwartet 71.63 %, gewonnen 71.86 %
+   ok     ehrlich: auf dem Papier im Mittel 0.03 % neben 50 % (erlaubt 0,2 %), hoechstens 5.64 %
+7. Ohne Anker zieht sich die Rangliste auseinander: Die Varianz der Wertungen waechst je Runde um k*k/4 (4.000 Spieler, 400 Runden).
+   ok     Zuwachs je Runde 60.2, k*k/4 = 60.3
+8. Mit Anker steht das Gleichgewicht: Steigung von Wertung gegen Koennen und Rest bleiben gleich (ehrlich, 20.000 Spieler).
+          Start     : Streuung Wertung 263.0, Steigung 1.000, Rest 82.4
+          Runde 600 : Streuung Wertung 263.0, Steigung 0.999, Rest 83.4
+          Runde 1200: Streuung Wertung 263.0, Steigung 1.000, Rest 82.6
+   ok     Rest aendert sich zwischen Runde 600 und 1200 um 1.01 % (erlaubt 3 %)
+   ok     Steigung 1.000: ein Punkt Wertung ist ein Punkt Koennen (erlaubt 3 % Abweichung)
+   ok     die Streuung der Wertungen bleibt genau gleich
+8b. Kalter Start: Die Wertungen werden am Anfang zufaellig vertauscht. Nach 4.000 Runden dasselbe Gleichgewicht (4.000 Spieler).
+          kalt am Anfang: Steigung -0.000
+          warm: Steigung 1.001, Rest 84.0; kalt: Steigung 1.001, Rest 84.2
+   ok     warm und kalt landen im selben Gleichgewicht (Rest auf 8 %, Steigung auf 0,03)
+9. Gezinkte Systeme tun, was sie sollen (400 Runden Einschwingen, 200 Runden gezaehlt).
+          ehrlich  : gebremst - (0.00 % der Spiele), geholfen -, auf dem Papier im Mittel 0.03 % neben 50 %, hoechstens 6.99 %
+   ok     ehrlich  : Siegquote ueber alle Spieler genau 50 %
+   ok     ehrlich: niemand wird gebremst oder bevorzugt
+   ok     ehrlich  : auf dem Papier im Mittel naeher als 1 Punkt an 50 %
+          bremse   : gebremst 43.43 % (11.54 % der Spiele), geholfen -, auf dem Papier im Mittel 0.27 % neben 50 %, hoechstens 7.58 %
+   ok     bremse   : Siegquote ueber alle Spieler genau 50 %
+   ok     bremse   : gebremste Spieler liegen klar unter 50 %
+   ok     bremse: niemand wird bevorzugt
+   ok     bremse   : auf dem Papier im Mittel naeher als 1 Punkt an 50 %
+          fuenfzig : gebremst 44.31 % (11.44 % der Spiele), geholfen 55.70 %, auf dem Papier im Mittel 0.35 % neben 50 %, hoechstens 6.35 %
+   ok     fuenfzig : Siegquote ueber alle Spieler genau 50 %
+   ok     fuenfzig : gebremste Spieler liegen klar unter 50 %
+   ok     fuenfzig : bevorzugte Spieler liegen klar ueber 50 %
+   ok     fuenfzig : auf dem Papier im Mittel naeher als 1 Punkt an 50 %
+          verlierer: gebremst 45.29 % (13.42 % der Spiele), geholfen 54.73 %, auf dem Papier im Mittel 0.36 % neben 50 %, hoechstens 3.29 %
+   ok     verlierer: Siegquote ueber alle Spieler genau 50 %
+   ok     verlierer: gebremste Spieler liegen klar unter 50 %
+   ok     verlierer: bevorzugte Spieler liegen klar ueber 50 %
+   ok     verlierer: auf dem Papier im Mittel naeher als 1 Punkt an 50 %
+10. Haerteregler: Je mehr Punkte das gezinkte System verdeckt obendrauf legt, desto tiefer die Siegchance der Gebremsten (bremse, 4.000 Spieler).
+   ok     0: 43.60 % (gewonnen 43.26 %), 25: 41.17 % (gewonnen 40.98 %), 50: 38.63 % (gewonnen 38.69 %), 100: 33.27 % (gewonnen 33.49 %), 150: 27.90 % (gewonnen 27.89 %)
+
+Alle Pruefungen bestanden.

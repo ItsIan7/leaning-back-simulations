@@ -1,0 +1,34 @@
+Folge 4, Zusatzmessungen fuer Fassung 3. 40000 Spieler, Streuung 250, 400 Runden Einschwingen, 200 Spiele je Spieler. Modell unveraendert.
+
+A. MEHRERE SPIELVERLAEUFE ZUSAMMEN (Alarm = ausserhalb dessen, was 95 % der Gruppen im ehrlichen System sehen)
+   System            | Gruppe | Regel                                   | Fehlalarm ehrlich | gefunden
+   bremse            |      1 | Siegquote nach 3 Siegen zu niedrig      |   4.6 % |  11.2 %  (Schwelle 29.4 %, 40000 Gruppen)
+   bremse            |      1 | Siegquote nach 3 Niederlagen zu niedrig |   4.7 % |   3.5 %  (Schwelle 36.4 %, 40000 Gruppen)
+   bremse            |      1 | Serie setzt sich zu oft fort            |   4.9 % |   1.5 %  (Schwelle 60.0 %, 40000 Gruppen)
+   bremse            |     10 | Siegquote nach 3 Siegen zu niedrig      |   5.0 % |  62.8 %  (Schwelle 44.3 %, 4000 Gruppen)
+   bremse            |     10 | Siegquote nach 3 Niederlagen zu niedrig |   5.0 % |   1.9 %  (Schwelle 45.4 %, 4000 Gruppen)
+   bremse            |     10 | Serie setzt sich zu oft fort            |   5.0 % |   0.1 %  (Schwelle 53.2 %, 4000 Gruppen)
+   bremse            |    100 | Siegquote nach 3 Siegen zu niedrig      |   5.0 % | 100.0 %  (Schwelle 48.1 %, 400 Gruppen)
+   bremse            |    100 | Siegquote nach 3 Niederlagen zu niedrig |   5.0 % |   0.3 %  (Schwelle 48.8 %, 400 Gruppen)
+   bremse            |    100 | Serie setzt sich zu oft fort            |   4.8 % |   0.0 %  (Schwelle 50.8 %, 400 Gruppen)
+   verlierer         |      1 | Siegquote nach 3 Siegen zu niedrig      |   4.6 % |   1.4 %  (Schwelle 29.4 %, 40000 Gruppen)
+   verlierer         |      1 | Siegquote nach 3 Niederlagen zu niedrig |   4.7 % |  13.1 %  (Schwelle 36.4 %, 40000 Gruppen)
+   verlierer         |      1 | Serie setzt sich zu oft fort            |   4.9 % |  18.5 %  (Schwelle 60.0 %, 40000 Gruppen)
+   verlierer         |     10 | Siegquote nach 3 Siegen zu niedrig      |   5.0 % |   0.1 %  (Schwelle 44.3 %, 4000 Gruppen)
+   verlierer         |     10 | Siegquote nach 3 Niederlagen zu niedrig |   5.0 % |  50.8 %  (Schwelle 45.4 %, 4000 Gruppen)
+   verlierer         |     10 | Serie setzt sich zu oft fort            |   5.0 % |  75.1 %  (Schwelle 53.2 %, 4000 Gruppen)
+   verlierer         |    100 | Siegquote nach 3 Siegen zu niedrig      |   5.0 % |   0.0 %  (Schwelle 48.1 %, 400 Gruppen)
+   verlierer         |    100 | Siegquote nach 3 Niederlagen zu niedrig |   5.0 % | 100.0 %  (Schwelle 48.8 %, 400 Gruppen)
+   verlierer         |    100 | Serie setzt sich zu oft fort            |   4.8 % | 100.0 %  (Schwelle 50.8 %, 400 Gruppen)
+
+C. WIE VIELE SPIELE SIND FUER IRGENDWEN GEZINKT, UND AUF WELCHER SEITE STEHT EIN SPIELER IM SCHNITT?
+   System            | Spiele mit Eingriff | gebremstes Team (Anteil, Siegquote) | beguenstigtes Team (Anteil, Siegquote) | kein Eingriff
+   bremse            | 70.1 % | 35.0 %, 42.6 % | 35.0 %, 57.4 % | 29.9 %
+   verlierer         | 94.6 % | 47.3 %, 43.5 % | 47.3 %, 56.5 % | 5.4 %
+
+B. EINE LIGA ZU TIEF, ERSTE 100 SPIELE: AUF WELCHER SEITE? (je 1000 Spieler aus Silver bis Platinum)
+   System            | selbst gebremst | im gebremsten Team (mit selbst) | im beguenstigten Team | Siege
+   bremse            | 14.9 von 100 | 15.6 von 100 | 54.3 von 100 | 55.2
+   verlierer         | 8.9 von 100 | 14.3 von 100 | 80.6 von 100 | 55.8
+
+Laufzeit 27 s.

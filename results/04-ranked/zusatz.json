@@ -1,0 +1,130 @@
+{
+ "params": {
+  "n": 40000,
+  "sigma": 250,
+  "k": 15.525255382584096,
+  "jitter": 30,
+  "rig": "ehrlich",
+  "streak": 3,
+  "rigNoise": 0,
+  "tol": 5,
+  "force": 0,
+  "initErr": 82.11344842750347,
+  "anchor": true,
+  "seed": 2026,
+  "burn": 400,
+  "rounds": 200
+ },
+ "cases": [
+  {
+   "name": "ehrlich",
+   "afterWins": {
+    "moments": 24.583325,
+    "lostNext": 0.5031133908858952,
+    "lostNextThree": 0.12613122919702685
+   },
+   "anyThreeLost": 0.12420050505050505,
+   "afterLosses": {
+    "moments": 24.58975,
+    "wonNext": 0.5026687949247146
+   },
+   "climb": {
+    "tierPoints": 156.20154558700133,
+    "wins100": 53.22,
+    "hurtGames100": 0,
+    "gapAfter100": 0.6436182987816159,
+    "gapAfter200": 0.42110254254413304,
+    "gamesMedian": 206,
+    "gamesP90": 531
+   }
+  },
+  {
+   "name": "bremse",
+   "afterWins": {
+    "moments": 22.88825,
+    "lostNext": 0.5655631164462115,
+    "lostNextThree": 0.13828165106550305
+   },
+   "anyThreeLost": 0.11932209595959596,
+   "afterLosses": {
+    "moments": 23.6242,
+    "wonNext": 0.514985692637211
+   },
+   "climb": {
+    "tierPoints": 155.9356476044953,
+    "wins100": 55.186,
+    "hurtGames100": 14.871,
+    "gapAfter100": 0.4556282349170311,
+    "gapAfter200": 0.1915894047078561,
+    "gamesMedian": 139,
+    "gamesP90": 294
+   }
+  },
+  {
+   "name": "bremse hart (150)",
+   "afterWins": {
+    "moments": 19.00845,
+    "lostNext": 0.7204651089383932,
+    "lostNextThree": 0.1718669854722505
+   },
+   "anyThreeLost": 0.10630972222222222,
+   "afterLosses": {
+    "moments": 21.049675,
+    "wonNext": 0.5581915160210312
+   },
+   "climb": {
+    "tierPoints": 156.01932504988682,
+    "wins100": 58.588,
+    "hurtGames100": 15.609,
+    "gapAfter100": 0.12822365958758514,
+    "gapAfter200": 0.03783939358369779,
+    "gamesMedian": 76,
+    "gamesP90": 126
+   }
+  },
+  {
+   "name": "fuenfzig",
+   "afterWins": {
+    "moments": 22.677525,
+    "lostNext": 0.5570030239190564,
+    "lostNextThree": 0.1403426961275536
+   },
+   "anyThreeLost": 0.11449368686868687,
+   "afterLosses": {
+    "moments": 22.671475,
+    "wonNext": 0.5569708190578689
+   },
+   "climb": {
+    "tierPoints": 156.09845988552428,
+    "wins100": 55.598,
+    "hurtGames100": 15.497,
+    "gapAfter100": 0.41844715254723325,
+    "gapAfter200": 0.16511340648332504,
+    "gamesMedian": 134,
+    "gamesP90": 282
+   }
+  },
+  {
+   "name": "verlierer",
+   "afterWins": {
+    "moments": 26.532625,
+    "lostNext": 0.45304130292423006,
+    "lostNextThree": 0.11529202255713485
+   },
+   "anyThreeLost": 0.13409406565656565,
+   "afterLosses": {
+    "moments": 26.55475,
+    "wonNext": 0.45277681017520405
+   },
+   "climb": {
+    "tierPoints": 155.59171170790566,
+    "wins100": 55.826,
+    "hurtGames100": 8.92,
+    "gapAfter100": 0.39388826300142443,
+    "gapAfter200": 0.15532554598335804,
+    "gamesMedian": 119,
+    "gamesP90": 266
+   }
+  }
+ ]
+}
