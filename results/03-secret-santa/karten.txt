@@ -1,0 +1,4 @@
+Runden 200000
+eigener Name 0 | ein Kreis 200000 | Paar gegenseitig 0
+seltenste/haeufigste Paarung (1 = fair): 0.984 / 1.016
+Nachbar-Treffer je Runde nach dem zweiten Mischen: 1.109 (ohne zweites Mischen waeren es 10)
