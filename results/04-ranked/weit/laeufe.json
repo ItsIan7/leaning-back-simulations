@@ -1,0 +1,2384 @@
+{
+ "params": {
+  "n": 20000,
+  "sigma": 400,
+  "k": 24.368001629977734,
+  "jitter": 30,
+  "rig": "ehrlich",
+  "streak": 3,
+  "rigNoise": 0,
+  "tol": 5,
+  "force": 0,
+  "initErr": 102.87382129530977,
+  "anchor": true,
+  "seed": 2026,
+  "stepsPerTier": 20,
+  "burn": 400,
+  "nLong": 20000
+ },
+ "tiers": {
+  "names": [
+   "Iron",
+   "Bronze",
+   "Silver",
+   "Gold",
+   "Platinum",
+   "Emerald",
+   "Diamond",
+   "Master+"
+  ],
+  "bounds": [
+   -738.6467207424756,
+   -356.9892436793218,
+   -105.44211963840868,
+   139.50240323463757,
+   371.8833305740511,
+   691.1060128606349,
+   1002.5217840884159
+  ],
+  "width": 242.9575247511243,
+  "division": 60.73938118778108,
+  "pointsPerWin": 12.184000814988867,
+  "lpPerWin": 20.05947472089149,
+  "bandMeanSkill": [
+   -853.1942864942607,
+   -478.61491631652,
+   -206.9394033393304,
+   13.675659534223364,
+   229.44782460655023,
+   471.34876415626496,
+   755.1615928820179,
+   1077.3620542668982
+  ]
+ },
+ "systems": [
+  {
+   "rig": "ehrlich",
+   "fit": {
+    "slope": 1.001825972024204,
+    "rest": 105.36044160617448,
+    "sd": 412.97851968415773
+   },
+   "streaks100": {
+    "games": 100,
+    "loss": {
+     "5": 0.81215,
+     "7": 0.30935,
+     "10": 0.0394
+    },
+    "win": {
+     "5": 0.81885,
+     "7": 0.3104,
+     "10": 0.03645
+    },
+    "coin": {
+     "5": 0.8101095991963579,
+     "7": 0.3175203874966059,
+     "10": 0.044137228640421695
+    },
+    "longestLoss": {
+     "median": 6,
+     "p90": 8,
+     "p99": 11,
+     "max": 19
+    }
+   },
+   "streaks200": {
+    "games": 200,
+    "loss": {
+     "5": 0.96915,
+     "7": 0.53575,
+     "10": 0.081
+    },
+    "win": {
+     "5": 0.97235,
+     "7": 0.5358,
+     "10": 0.07785
+    },
+    "coin": {
+     "5": 0.9659033812596819,
+     "7": 0.5437079159158527,
+     "10": 0.08991868634067579
+    },
+    "longestLoss": {
+     "median": 7,
+     "p90": 9,
+     "p99": 12,
+     "max": 19
+    }
+   },
+   "after": [
+    {
+     "len": 1,
+     "afterLosses": 0.5019869346733669,
+     "afterLossesGames": 1990000,
+     "afterWins": 0.49801306532663314,
+     "afterWinsGames": 1990000
+    },
+    {
+     "len": 2,
+     "afterLosses": 0.5033416155367375,
+     "afterLossesGames": 986050,
+     "afterWins": 0.4962263576897723,
+     "afterWinsGames": 986050
+    },
+    {
+     "len": 3,
+     "afterLosses": 0.5047948242171464,
+     "afterLossesGames": 487192,
+     "afterWins": 0.49473803140952555,
+     "afterWinsGames": 486795
+    },
+    {
+     "len": 5,
+     "afterLosses": 0.5073444504822714,
+     "afterLossesGames": 117776,
+     "afterWins": 0.4909627286948242,
+     "afterWinsGames": 117624
+    }
+   ],
+   "intent": {
+    "hurtShare": 0,
+    "hurtChance": null,
+    "hurtWon": null,
+    "hurtMatesMinusFoes": null,
+    "helpedShare": 0,
+    "helpedChance": null,
+    "helpedWon": null,
+    "restChance": 0.49999999999999994
+   },
+   "mates": {
+    "all": 8.236611392931081e-17,
+    "wins": 11.328438389934929,
+    "losses": -11.328438389934117,
+    "ratingAll": 8.100187187665143e-19,
+    "topMatesLowerOnPaper": 1,
+    "topMatesLowerInTruth": 0.56379
+   },
+   "balance": {
+    "paperOff": 0.0003429935881981464,
+    "trueOff": 0.07215956932557432,
+    "true4555": 0.4129125,
+    "true4060": 0.72668,
+    "lobbySpread": 92.47469194664545
+   },
+   "swing200": {
+    "medianDivisions": 3.7431525556782246,
+    "p90Divisions": 5.2791469400594515,
+    "p10Divisions": 2.700532756671658
+   },
+   "winrate100": {
+    "p5": 0.43,
+    "p95": 0.57,
+    "atMost40": 0.01235,
+    "atLeast60": 0.01255
+   }
+  },
+  {
+   "rig": "bremse",
+   "fit": {
+    "slope": 1.0221354801738982,
+    "rest": 67.60456805508858,
+    "sd": 412.9785196841589
+   },
+   "streaks100": {
+    "games": 100,
+    "loss": {
+     "5": 0.795,
+     "7": 0.2691,
+     "10": 0.02905
+    },
+    "win": {
+     "5": 0.7114,
+     "7": 0.16965,
+     "10": 0.0118
+    },
+    "coin": {
+     "5": 0.8101095991963579,
+     "7": 0.3175203874966059,
+     "10": 0.044137228640421695
+    },
+    "longestLoss": {
+     "median": 6,
+     "p90": 8,
+     "p99": 11,
+     "max": 18
+    }
+   },
+   "streaks200": {
+    "games": 200,
+    "loss": {
+     "5": 0.96475,
+     "7": 0.48445,
+     "10": 0.0612
+    },
+    "win": {
+     "5": 0.92535,
+     "7": 0.32545,
+     "10": 0.0245
+    },
+    "coin": {
+     "5": 0.9659033812596819,
+     "7": 0.5437079159158527,
+     "10": 0.08991868634067579
+    },
+    "longestLoss": {
+     "median": 6,
+     "p90": 9,
+     "p99": 12,
+     "max": 18
+    }
+   },
+   "after": [
+    {
+     "len": 1,
+     "afterLosses": 0.5132814070351759,
+     "afterLossesGames": 1990000,
+     "afterWins": 0.4867185929648241,
+     "afterWinsGames": 1990000
+    },
+    {
+     "len": 2,
+     "afterLosses": 0.5167897360545574,
+     "afterLossesGames": 963684,
+     "afterWins": 0.4638698992615837,
+     "afterWinsGames": 963684
+    },
+    {
+     "len": 3,
+     "afterLosses": 0.5203021963196806,
+     "afterLossesGames": 463275,
+     "afterWins": 0.4170376165681963,
+     "afterWinsGames": 444804
+    },
+    {
+     "len": 5,
+     "afterLosses": 0.5271339307893681,
+     "afterLossesGames": 104666,
+     "afterWins": 0.41141003073851246,
+     "afterWinsGames": 76126
+    }
+   ],
+   "intent": {
+    "hurtShare": 0.11289275,
+    "hurtChance": 0.4155861605035382,
+    "hurtWon": 0.4170041920318178,
+    "hurtMatesMinusFoes": -63.202559113161534,
+    "helpedShare": 0,
+    "helpedChance": null,
+    "helpedWon": null,
+    "restChance": 0.5107424558629483
+   },
+   "mates": {
+    "all": 7.830180948076304e-17,
+    "wins": 11.727467409562491,
+    "losses": -11.727467409562262,
+    "ratingAll": 7.482015007553854e-18,
+    "topMatesLowerOnPaper": 0.998255,
+    "topMatesLowerInTruth": 0.5378225
+   },
+   "balance": {
+    "paperOff": 0.0027276738739598007,
+    "trueOff": 0.08010586413445592,
+    "true4555": 0.272705,
+    "true4060": 0.671265,
+    "lobbySpread": 92.49987437548329
+   },
+   "swing200": {
+    "medianDivisions": 3.2540244276522574,
+    "p90Divisions": 4.437990997277083,
+    "p10Divisions": 2.4119690491497936
+   },
+   "winrate100": {
+    "p5": 0.44,
+    "p95": 0.56,
+    "atMost40": 0.00375,
+    "atLeast60": 0.00345
+   }
+  },
+  {
+   "rig": "fuenfzig",
+   "fit": {
+    "slope": 1.0239111183435279,
+    "rest": 63.19175432979127,
+    "sd": 412.9785196841574
+   },
+   "streaks100": {
+    "games": 100,
+    "loss": {
+     "5": 0.7197,
+     "7": 0.18385,
+     "10": 0.0142
+    },
+    "win": {
+     "5": 0.7208,
+     "7": 0.18605,
+     "10": 0.01435
+    },
+    "coin": {
+     "5": 0.8101095991963579,
+     "7": 0.3175203874966059,
+     "10": 0.044137228640421695
+    },
+    "longestLoss": {
+     "median": 5,
+     "p90": 7,
+     "p99": 10,
+     "max": 16
+    }
+   },
+   "streaks200": {
+    "games": 200,
+    "loss": {
+     "5": 0.9299,
+     "7": 0.3456,
+     "10": 0.0294
+    },
+    "win": {
+     "5": 0.9305,
+     "7": 0.3478,
+     "10": 0.02945
+    },
+    "coin": {
+     "5": 0.9659033812596819,
+     "7": 0.5437079159158527,
+     "10": 0.08991868634067579
+    },
+    "longestLoss": {
+     "median": 6,
+     "p90": 8,
+     "p99": 11,
+     "max": 16
+    }
+   },
+   "after": [
+    {
+     "len": 1,
+     "afterLosses": 0.5178909547738694,
+     "afterLossesGames": 1990000,
+     "afterWins": 0.48210904522613063,
+     "afterWinsGames": 1990000
+    },
+    {
+     "len": 2,
+     "afterLosses": 0.5370266201994237,
+     "afterLossesGames": 954651,
+     "afterWins": 0.46301527992952396,
+     "afterWinsGames": 954651
+    },
+    {
+     "len": 3,
+     "afterLosses": 0.573707978607291,
+     "afterLossesGames": 439776,
+     "afterWins": 0.42678449230321536,
+     "afterWinsGames": 439859
+    },
+    {
+     "len": 5,
+     "afterLosses": 0.5767286273615387,
+     "afterLossesGames": 78921,
+     "afterWins": 0.4219549901160728,
+     "afterWinsGames": 78916
+    }
+   ],
+   "intent": {
+    "hurtShare": 0.11165925,
+    "hurtChance": 0.426130456701845,
+    "hurtWon": 0.42677386781659377,
+    "hurtMatesMinusFoes": -54.69682511017892,
+    "helpedShare": 0.1116215,
+    "helpedChance": 0.5738267115413673,
+    "helpedWon": 0.573652925287691,
+    "restChance": 0.5000097455035288
+   },
+   "mates": {
+    "all": 1.333546606474556e-16,
+    "wins": 11.76385230818448,
+    "losses": -11.763852308185484,
+    "ratingAll": -2.4687807353984682e-17,
+    "topMatesLowerOnPaper": 0.997545,
+    "topMatesLowerInTruth": 0.513555
+   },
+   "balance": {
+    "paperOff": 0.003494582721730249,
+    "trueOff": 0.08306694965288976,
+    "true4555": 0.20264,
+    "true4060": 0.679495,
+    "lobbySpread": 92.52050491462694
+   },
+   "swing200": {
+    "medianDivisions": 3.1575215611085636,
+    "p90Divisions": 4.291612422941763,
+    "p10Divisions": 2.345116525207987
+   },
+   "winrate100": {
+    "p5": 0.44,
+    "p95": 0.56,
+    "atMost40": 0.00335,
+    "atLeast60": 0.0034
+   }
+  },
+  {
+   "rig": "verlierer",
+   "fit": {
+    "slope": 1.0193179524598932,
+    "rest": 74.05520029320262,
+    "sd": 412.9785196841596
+   },
+   "streaks100": {
+    "games": 100,
+    "loss": {
+     "5": 0.8953,
+     "7": 0.44595,
+     "10": 0.0801
+    },
+    "win": {
+     "5": 0.89445,
+     "7": 0.448,
+     "10": 0.08415
+    },
+    "coin": {
+     "5": 0.8101095991963579,
+     "7": 0.3175203874966059,
+     "10": 0.044137228640421695
+    },
+    "longestLoss": {
+     "median": 6,
+     "p90": 9,
+     "p99": 13,
+     "max": 24
+    }
+   },
+   "streaks200": {
+    "games": 200,
+    "loss": {
+     "5": 0.993,
+     "7": 0.7151,
+     "10": 0.1664
+    },
+    "win": {
+     "5": 0.9909,
+     "7": 0.7148,
+     "10": 0.16455
+    },
+    "coin": {
+     "5": 0.9659033812596819,
+     "7": 0.5437079159158527,
+     "10": 0.08991868634067579
+    },
+    "longestLoss": {
+     "median": 7,
+     "p90": 10,
+     "p99": 14,
+     "max": 24
+    }
+   },
+   "after": [
+    {
+     "len": 1,
+     "afterLosses": 0.4854035175879397,
+     "afterLossesGames": 1990000,
+     "afterWins": 0.5145964824120604,
+     "afterWinsGames": 1990000
+    },
+    {
+     "len": 2,
+     "afterLosses": 0.47197939761176394,
+     "afterLossesGames": 1018911,
+     "afterWins": 0.5286349838209617,
+     "afterWinsGames": 1018911
+    },
+    {
+     "len": 3,
+     "afterLosses": 0.4438954498414039,
+     "afterLossesGames": 535322,
+     "afterWins": 0.5567730849100784,
+     "afterWinsGames": 535967
+    },
+    {
+     "len": 5,
+     "afterLosses": 0.45079446909579657,
+     "afterLossesGames": 162939,
+     "afterWins": 0.5506569985155682,
+     "afterWinsGames": 163699
+    }
+   ],
+   "intent": {
+    "hurtShare": 0.13593225,
+    "hurtChance": 0.4421001560796372,
+    "hurtWon": 0.44378173685788325,
+    "hurtMatesMinusFoes": -50.03006266262285,
+    "helpedShare": 0.1361095,
+    "helpedChance": 0.557772786366238,
+    "helpedWon": 0.5569670008338874,
+    "restChance": 0.5000096585111082
+   },
+   "mates": {
+    "all": 1.3682210919796488e-16,
+    "wins": 11.615139234729723,
+    "losses": -11.615139234730266,
+    "ratingAll": -6.116351869422942e-17,
+    "topMatesLowerOnPaper": 0.997585,
+    "topMatesLowerInTruth": 0.5185375
+   },
+   "balance": {
+    "paperOff": 0.0035763016622020268,
+    "trueOff": 0.08136351174048534,
+    "true4555": 0.232045,
+    "true4060": 0.6948,
+    "lobbySpread": 92.46627020253705
+   },
+   "swing200": {
+    "medianDivisions": 3.6562539120774535,
+    "p90Divisions": 4.967239958001256,
+    "p10Divisions": 2.7120032905867424
+   },
+   "winrate100": {
+    "p5": 0.44,
+    "p95": 0.56,
+    "atMost40": 0.0081,
+    "atLeast60": 0.0086
+   }
+  }
+ ],
+ "detect200": [
+  {
+   "rig": "bremse",
+   "at100": {
+    "games": 100,
+    "afterWinsLow": {
+     "threshold": 0.2,
+     "falseAlarm": 0.0432,
+     "detected": 0.09245
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6818181818181818,
+     "falseAlarm": 0.0484,
+     "detected": 0.0123
+    },
+    "afterLossesLow": {
+     "threshold": 0.3157894736842105,
+     "falseAlarm": 0.04645,
+     "detected": 0.04035
+    },
+    "afterLossesHigh": {
+     "threshold": 0.8,
+     "falseAlarm": 0.04345,
+     "detected": 0.05115
+    },
+    "contLow": {
+     "threshold": 0.29411764705882354,
+     "falseAlarm": 0.0491,
+     "detected": 0.1012
+    },
+    "contHigh": {
+     "threshold": 0.6363636363636364,
+     "falseAlarm": 0.0494,
+     "detected": 0.01715
+    },
+    "repeatLow": {
+     "threshold": 0.41414141414141414,
+     "falseAlarm": 0.0375,
+     "detected": 0.05615
+    },
+    "repeatHigh": {
+     "threshold": 0.5757575757575758,
+     "falseAlarm": 0.0487,
+     "detected": 0.02625
+    },
+    "longestLossHigh": {
+     "threshold": 9,
+     "falseAlarm": 0.0394,
+     "detected": 0.02905
+    },
+    "pooledAfterWins": {
+     "honest": 0.4939809829113343,
+     "rigged": 0.41652390415496016
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5044160737582267,
+     "rigged": 0.5212115891132573
+    },
+    "gamesAfterWins": {
+     "honest": 11.9787,
+     "rigged": 10.94475
+    },
+    "gamesAfterLosses": {
+     "honest": 11.99595,
+     "rigged": 11.39
+    },
+    "gamesAfterStreak": {
+     "honest": 23.97465,
+     "rigged": 22.33475
+    }
+   },
+   "at200": {
+    "games": 200,
+    "afterWinsLow": {
+     "threshold": 0.3,
+     "falseAlarm": 0.0493,
+     "detected": 0.1541
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6333333333333333,
+     "falseAlarm": 0.0497,
+     "detected": 0.00625
+    },
+    "afterLossesLow": {
+     "threshold": 0.36666666666666664,
+     "falseAlarm": 0.0497,
+     "detected": 0.03555
+    },
+    "afterLossesHigh": {
+     "threshold": 0.7058823529411765,
+     "falseAlarm": 0.0456,
+     "detected": 0.05655
+    },
+    "contLow": {
+     "threshold": 0.3617021276595745,
+     "falseAlarm": 0.04965,
+     "detected": 0.14685
+    },
+    "contHigh": {
+     "threshold": 0.6,
+     "falseAlarm": 0.04755,
+     "detected": 0.0094
+    },
+    "repeatLow": {
+     "threshold": 0.44221105527638194,
+     "falseAlarm": 0.0497,
+     "detected": 0.0862
+    },
+    "repeatHigh": {
+     "threshold": 0.5577889447236181,
+     "falseAlarm": 0.0391,
+     "detected": 0.0146
+    },
+    "longestLossHigh": {
+     "threshold": 10,
+     "falseAlarm": 0.03915,
+     "detected": 0.02855
+    },
+    "pooledAfterWins": {
+     "honest": 0.49473803140952555,
+     "rigged": 0.4170376165681963
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5047948242171464,
+     "rigged": 0.5203021963196806
+    },
+    "gamesAfterWins": {
+     "honest": 24.33975,
+     "rigged": 22.2402
+    },
+    "gamesAfterLosses": {
+     "honest": 24.3596,
+     "rigged": 23.16375
+    },
+    "gamesAfterStreak": {
+     "honest": 48.699349999999995,
+     "rigged": 45.40395
+    }
+   }
+  },
+  {
+   "rig": "fuenfzig",
+   "at100": {
+    "games": 100,
+    "afterWinsLow": {
+     "threshold": 0.2,
+     "falseAlarm": 0.0432,
+     "detected": 0.08545
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6818181818181818,
+     "falseAlarm": 0.0484,
+     "detected": 0.01785
+    },
+    "afterLossesLow": {
+     "threshold": 0.3157894736842105,
+     "falseAlarm": 0.04645,
+     "detected": 0.01685
+    },
+    "afterLossesHigh": {
+     "threshold": 0.8,
+     "falseAlarm": 0.04345,
+     "detected": 0.08645
+    },
+    "contLow": {
+     "threshold": 0.29411764705882354,
+     "falseAlarm": 0.0491,
+     "detected": 0.13665
+    },
+    "contHigh": {
+     "threshold": 0.6363636363636364,
+     "falseAlarm": 0.0494,
+     "detected": 0.0106
+    },
+    "repeatLow": {
+     "threshold": 0.41414141414141414,
+     "falseAlarm": 0.0375,
+     "detected": 0.05985
+    },
+    "repeatHigh": {
+     "threshold": 0.5757575757575758,
+     "falseAlarm": 0.0487,
+     "detected": 0.01855
+    },
+    "longestLossHigh": {
+     "threshold": 9,
+     "falseAlarm": 0.0394,
+     "detected": 0.0142
+    },
+    "pooledAfterWins": {
+     "honest": 0.4939809829113343,
+     "rigged": 0.42836196641491686
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5044160737582267,
+     "rigged": 0.5731610035458867
+    },
+    "gamesAfterWins": {
+     "honest": 11.9787,
+     "rigged": 10.8441
+    },
+    "gamesAfterLosses": {
+     "honest": 11.99595,
+     "rigged": 10.84355
+    },
+    "gamesAfterStreak": {
+     "honest": 23.97465,
+     "rigged": 21.687649999999998
+    }
+   },
+   "at200": {
+    "games": 200,
+    "afterWinsLow": {
+     "threshold": 0.3,
+     "falseAlarm": 0.0493,
+     "detected": 0.1357
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6333333333333333,
+     "falseAlarm": 0.0497,
+     "detected": 0.00845
+    },
+    "afterLossesLow": {
+     "threshold": 0.36666666666666664,
+     "falseAlarm": 0.0497,
+     "detected": 0.0097
+    },
+    "afterLossesHigh": {
+     "threshold": 0.7058823529411765,
+     "falseAlarm": 0.0456,
+     "detected": 0.12635
+    },
+    "contLow": {
+     "threshold": 0.3617021276595745,
+     "falseAlarm": 0.04965,
+     "detected": 0.21985
+    },
+    "contHigh": {
+     "threshold": 0.6,
+     "falseAlarm": 0.04755,
+     "detected": 0.00375
+    },
+    "repeatLow": {
+     "threshold": 0.44221105527638194,
+     "falseAlarm": 0.0497,
+     "detected": 0.10115
+    },
+    "repeatHigh": {
+     "threshold": 0.5577889447236181,
+     "falseAlarm": 0.0391,
+     "detected": 0.00935
+    },
+    "longestLossHigh": {
+     "threshold": 10,
+     "falseAlarm": 0.03915,
+     "detected": 0.0117
+    },
+    "pooledAfterWins": {
+     "honest": 0.49473803140952555,
+     "rigged": 0.42678449230321536
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5047948242171464,
+     "rigged": 0.573707978607291
+    },
+    "gamesAfterWins": {
+     "honest": 24.33975,
+     "rigged": 21.99295
+    },
+    "gamesAfterLosses": {
+     "honest": 24.3596,
+     "rigged": 21.9888
+    },
+    "gamesAfterStreak": {
+     "honest": 48.699349999999995,
+     "rigged": 43.981750000000005
+    }
+   }
+  },
+  {
+   "rig": "verlierer",
+   "at100": {
+    "games": 100,
+    "afterWinsLow": {
+     "threshold": 0.2,
+     "falseAlarm": 0.0432,
+     "detected": 0.02035
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6818181818181818,
+     "falseAlarm": 0.0484,
+     "detected": 0.1259
+    },
+    "afterLossesLow": {
+     "threshold": 0.3157894736842105,
+     "falseAlarm": 0.04645,
+     "detected": 0.11425
+    },
+    "afterLossesHigh": {
+     "threshold": 0.8,
+     "falseAlarm": 0.04345,
+     "detected": 0.01965
+    },
+    "contLow": {
+     "threshold": 0.29411764705882354,
+     "falseAlarm": 0.0491,
+     "detected": 0.0148
+    },
+    "contHigh": {
+     "threshold": 0.6363636363636364,
+     "falseAlarm": 0.0494,
+     "detected": 0.15915
+    },
+    "repeatLow": {
+     "threshold": 0.41414141414141414,
+     "falseAlarm": 0.0375,
+     "detected": 0.0245
+    },
+    "repeatHigh": {
+     "threshold": 0.5757575757575758,
+     "falseAlarm": 0.0487,
+     "detected": 0.10775
+    },
+    "longestLossHigh": {
+     "threshold": 9,
+     "falseAlarm": 0.0394,
+     "detected": 0.0801
+    },
+    "pooledAfterWins": {
+     "honest": 0.4939809829113343,
+     "rigged": 0.5564838165304613
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5044160737582267,
+     "rigged": 0.44520800471312644
+    },
+    "gamesAfterWins": {
+     "honest": 11.9787,
+     "rigged": 13.18475
+    },
+    "gamesAfterLosses": {
+     "honest": 11.99595,
+     "rigged": 13.15475
+    },
+    "gamesAfterStreak": {
+     "honest": 23.97465,
+     "rigged": 26.3395
+    }
+   },
+   "at200": {
+    "games": 200,
+    "afterWinsLow": {
+     "threshold": 0.3,
+     "falseAlarm": 0.0493,
+     "detected": 0.01235
+    },
+    "afterWinsHigh": {
+     "threshold": 0.6333333333333333,
+     "falseAlarm": 0.0497,
+     "detected": 0.16495
+    },
+    "afterLossesLow": {
+     "threshold": 0.36666666666666664,
+     "falseAlarm": 0.0497,
+     "detected": 0.16415
+    },
+    "afterLossesHigh": {
+     "threshold": 0.7058823529411765,
+     "falseAlarm": 0.0456,
+     "detected": 0.0111
+    },
+    "contLow": {
+     "threshold": 0.3617021276595745,
+     "falseAlarm": 0.04965,
+     "detected": 0.0074
+    },
+    "contHigh": {
+     "threshold": 0.6,
+     "falseAlarm": 0.04755,
+     "detected": 0.22645
+    },
+    "repeatLow": {
+     "threshold": 0.44221105527638194,
+     "falseAlarm": 0.0497,
+     "detected": 0.023
+    },
+    "repeatHigh": {
+     "threshold": 0.5577889447236181,
+     "falseAlarm": 0.0391,
+     "detected": 0.11
+    },
+    "longestLossHigh": {
+     "threshold": 10,
+     "falseAlarm": 0.03915,
+     "detected": 0.0918
+    },
+    "pooledAfterWins": {
+     "honest": 0.49473803140952555,
+     "rigged": 0.5567730849100784
+    },
+    "pooledAfterLosses": {
+     "honest": 0.5047948242171464,
+     "rigged": 0.4438954498414039
+    },
+    "gamesAfterWins": {
+     "honest": 24.33975,
+     "rigged": 26.79835
+    },
+    "gamesAfterLosses": {
+     "honest": 24.3596,
+     "rigged": 26.7661
+    },
+    "gamesAfterStreak": {
+     "honest": 48.699349999999995,
+     "rigged": 53.56445
+    }
+   }
+  }
+ ],
+ "detectLong": [
+  {
+   "rig": "bremse",
+   "windows": [
+    {
+     "games": 100,
+     "afterWinsLow": {
+      "threshold": 0.2,
+      "falseAlarm": 0.04285,
+      "detected": 0.0939
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6842105263157895,
+      "falseAlarm": 0.04785,
+      "detected": 0.01225
+     },
+     "afterLossesLow": {
+      "threshold": 0.3157894736842105,
+      "falseAlarm": 0.04585,
+      "detected": 0.04125
+     },
+     "afterLossesHigh": {
+      "threshold": 0.8,
+      "falseAlarm": 0.04375,
+      "detected": 0.05055
+     },
+     "contLow": {
+      "threshold": 0.29411764705882354,
+      "falseAlarm": 0.04745,
+      "detected": 0.1015
+     },
+     "contHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0485,
+      "detected": 0.0175
+     },
+     "repeatLow": {
+      "threshold": 0.41414141414141414,
+      "falseAlarm": 0.038,
+      "detected": 0.0555
+     },
+     "repeatHigh": {
+      "threshold": 0.5858585858585859,
+      "falseAlarm": 0.03285,
+      "detected": 0.01515
+     },
+     "longestLossHigh": {
+      "threshold": 9,
+      "falseAlarm": 0.03835,
+      "detected": 0.0289
+     },
+     "pooledAfterWins": {
+      "honest": 0.4960136272045535,
+      "rigged": 0.41710453885802934
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047061710525769,
+      "rigged": 0.5198615892766641
+     },
+     "gamesAfterWins": {
+      "honest": 12.03475,
+      "rigged": 10.99065
+     },
+     "gamesAfterLosses": {
+      "honest": 12.02145,
+      "rigged": 11.4442
+     },
+     "gamesAfterStreak": {
+      "honest": 24.0562,
+      "rigged": 22.43485
+     }
+    },
+    {
+     "games": 200,
+     "afterWinsLow": {
+      "threshold": 0.3,
+      "falseAlarm": 0.0484,
+      "detected": 0.1568
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0471,
+      "detected": 0.00515
+     },
+     "afterLossesLow": {
+      "threshold": 0.36363636363636365,
+      "falseAlarm": 0.0463,
+      "detected": 0.03325
+     },
+     "afterLossesHigh": {
+      "threshold": 0.7,
+      "falseAlarm": 0.0465,
+      "detected": 0.0634
+     },
+     "contLow": {
+      "threshold": 0.3611111111111111,
+      "falseAlarm": 0.0483,
+      "detected": 0.14345
+     },
+     "contHigh": {
+      "threshold": 0.6,
+      "falseAlarm": 0.0475,
+      "detected": 0.0095
+     },
+     "repeatLow": {
+      "threshold": 0.44221105527638194,
+      "falseAlarm": 0.04655,
+      "detected": 0.08245
+     },
+     "repeatHigh": {
+      "threshold": 0.5577889447236181,
+      "falseAlarm": 0.04015,
+      "detected": 0.0164
+     },
+     "longestLossHigh": {
+      "threshold": 10,
+      "falseAlarm": 0.0393,
+      "detected": 0.027
+     },
+     "pooledAfterWins": {
+      "honest": 0.4958017415149748,
+      "rigged": 0.4160666339853114
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5040403440386234,
+      "rigged": 0.5208912085753571
+     },
+     "gamesAfterWins": {
+      "honest": 24.43275,
+      "rigged": 22.2349
+     },
+     "gamesAfterLosses": {
+      "honest": 24.41005,
+      "rigged": 23.16405
+     },
+     "gamesAfterStreak": {
+      "honest": 48.8428,
+      "rigged": 45.39895
+     }
+    },
+    {
+     "games": 500,
+     "afterWinsLow": {
+      "threshold": 0.38181818181818183,
+      "falseAlarm": 0.0488,
+      "detected": 0.3163
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5873015873015873,
+      "falseAlarm": 0.0493,
+      "detected": 0.00105
+     },
+     "afterLossesLow": {
+      "threshold": 0.41333333333333333,
+      "falseAlarm": 0.04935,
+      "detected": 0.02705
+     },
+     "afterLossesHigh": {
+      "threshold": 0.6153846153846154,
+      "falseAlarm": 0.0489,
+      "detected": 0.07985
+     },
+     "contLow": {
+      "threshold": 0.4153846153846154,
+      "falseAlarm": 0.05,
+      "detected": 0.2595
+     },
+     "contHigh": {
+      "threshold": 0.5639097744360902,
+      "falseAlarm": 0.04965,
+      "detected": 0.0034
+     },
+     "repeatLow": {
+      "threshold": 0.46092184368737477,
+      "falseAlarm": 0.0419,
+      "detected": 0.1072
+     },
+     "repeatHigh": {
+      "threshold": 0.5350701402805611,
+      "falseAlarm": 0.04535,
+      "detected": 0.01145
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.0246,
+      "detected": 0.0148
+     },
+     "pooledAfterWins": {
+      "honest": 0.4950462203698117,
+      "rigged": 0.41589540650917706
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5042036397427941,
+      "rigged": 0.5210864781085964
+     },
+     "gamesAfterWins": {
+      "honest": 61.49345,
+      "rigged": 56.06085
+     },
+     "gamesAfterLosses": {
+      "honest": 61.5538,
+      "rigged": 58.3905
+     },
+     "gamesAfterStreak": {
+      "honest": 123.04725,
+      "rigged": 114.45135
+     }
+    },
+    {
+     "games": 1000,
+     "afterWinsLow": {
+      "threshold": 0.41836734693877553,
+      "falseAlarm": 0.04995,
+      "detected": 0.5361
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5620915032679739,
+      "falseAlarm": 0.04985,
+      "detected": 0.0003
+     },
+     "afterLossesLow": {
+      "threshold": 0.43902439024390244,
+      "falseAlarm": 0.0498,
+      "detected": 0.02135
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5803571428571429,
+      "falseAlarm": 0.0495,
+      "detected": 0.10705
+     },
+     "contLow": {
+      "threshold": 0.4398148148148148,
+      "falseAlarm": 0.04995,
+      "detected": 0.4148
+     },
+     "contHigh": {
+      "threshold": 0.5450980392156862,
+      "falseAlarm": 0.0497,
+      "detected": 0.00045
+     },
+     "repeatLow": {
+      "threshold": 0.4724724724724725,
+      "falseAlarm": 0.04695,
+      "detected": 0.16725
+     },
+     "repeatHigh": {
+      "threshold": 0.5245245245245245,
+      "falseAlarm": 0.04535,
+      "detected": 0.00605
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.04715,
+      "detected": 0.029
+     },
+     "pooledAfterWins": {
+      "honest": 0.4953745427502909,
+      "rigged": 0.41588527204715536
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5045043148384694,
+      "rigged": 0.5215216835247743
+     },
+     "gamesAfterWins": {
+      "honest": 123.44185,
+      "rigged": 112.45385
+     },
+     "gamesAfterLosses": {
+      "honest": 123.49825,
+      "rigged": 117.09005
+     },
+     "gamesAfterStreak": {
+      "honest": 246.9401,
+      "rigged": 229.5439
+     }
+    },
+    {
+     "games": 2000,
+     "afterWinsLow": {
+      "threshold": 0.44155844155844154,
+      "falseAlarm": 0.0496,
+      "detected": 0.79775
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5440613026819924,
+      "falseAlarm": 0.04995,
+      "detected": 0.00005
+     },
+     "afterLossesLow": {
+      "threshold": 0.45703125,
+      "falseAlarm": 0.04975,
+      "detected": 0.01295
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5576923076923077,
+      "falseAlarm": 0.0498,
+      "detected": 0.1337
+     },
+     "contLow": {
+      "threshold": 0.4570230607966457,
+      "falseAlarm": 0.04975,
+      "detected": 0.659
+     },
+     "contHigh": {
+      "threshold": 0.5306513409961686,
+      "falseAlarm": 0.0499,
+      "detected": 0.00015
+     },
+     "repeatLow": {
+      "threshold": 0.4797398699349675,
+      "falseAlarm": 0.0464,
+      "detected": 0.25255
+     },
+     "repeatHigh": {
+      "threshold": 0.5167583791895948,
+      "falseAlarm": 0.04725,
+      "detected": 0.00315
+     },
+     "longestLossHigh": {
+      "threshold": 13,
+      "falseAlarm": 0.04715,
+      "detected": 0.0266
+     },
+     "pooledAfterWins": {
+      "honest": 0.49539908910114927,
+      "rigged": 0.4156977447685544
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047832985568607,
+      "rigged": 0.521437606631763
+     },
+     "gamesAfterWins": {
+      "honest": 247.21735,
+      "rigged": 225.20305
+     },
+     "gamesAfterLosses": {
+      "honest": 247.2457,
+      "rigged": 234.59825
+     },
+     "gamesAfterStreak": {
+      "honest": 494.46305,
+      "rigged": 459.80129999999997
+     }
+    }
+   ]
+  },
+  {
+   "rig": "fuenfzig",
+   "windows": [
+    {
+     "games": 100,
+     "afterWinsLow": {
+      "threshold": 0.2,
+      "falseAlarm": 0.04285,
+      "detected": 0.0881
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6842105263157895,
+      "falseAlarm": 0.04785,
+      "detected": 0.0168
+     },
+     "afterLossesLow": {
+      "threshold": 0.3157894736842105,
+      "falseAlarm": 0.04585,
+      "detected": 0.0162
+     },
+     "afterLossesHigh": {
+      "threshold": 0.8,
+      "falseAlarm": 0.04375,
+      "detected": 0.0874
+     },
+     "contLow": {
+      "threshold": 0.29411764705882354,
+      "falseAlarm": 0.04745,
+      "detected": 0.1404
+     },
+     "contHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0485,
+      "detected": 0.0088
+     },
+     "repeatLow": {
+      "threshold": 0.41414141414141414,
+      "falseAlarm": 0.038,
+      "detected": 0.0635
+     },
+     "repeatHigh": {
+      "threshold": 0.5858585858585859,
+      "falseAlarm": 0.03285,
+      "detected": 0.0112
+     },
+     "longestLossHigh": {
+      "threshold": 9,
+      "falseAlarm": 0.03835,
+      "detected": 0.0148
+     },
+     "pooledAfterWins": {
+      "honest": 0.4960136272045535,
+      "rigged": 0.42696857577059344
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047061710525769,
+      "rigged": 0.5747598245191863
+     },
+     "gamesAfterWins": {
+      "honest": 12.03475,
+      "rigged": 10.82445
+     },
+     "gamesAfterLosses": {
+      "honest": 12.02145,
+      "rigged": 10.8046
+     },
+     "gamesAfterStreak": {
+      "honest": 24.0562,
+      "rigged": 21.62905
+     }
+    },
+    {
+     "games": 200,
+     "afterWinsLow": {
+      "threshold": 0.3,
+      "falseAlarm": 0.0484,
+      "detected": 0.1375
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0471,
+      "detected": 0.0085
+     },
+     "afterLossesLow": {
+      "threshold": 0.36363636363636365,
+      "falseAlarm": 0.0463,
+      "detected": 0.0076
+     },
+     "afterLossesHigh": {
+      "threshold": 0.7,
+      "falseAlarm": 0.0465,
+      "detected": 0.1375
+     },
+     "contLow": {
+      "threshold": 0.3611111111111111,
+      "falseAlarm": 0.0483,
+      "detected": 0.21545
+     },
+     "contHigh": {
+      "threshold": 0.6,
+      "falseAlarm": 0.0475,
+      "detected": 0.00325
+     },
+     "repeatLow": {
+      "threshold": 0.44221105527638194,
+      "falseAlarm": 0.04655,
+      "detected": 0.10365
+     },
+     "repeatHigh": {
+      "threshold": 0.5577889447236181,
+      "falseAlarm": 0.04015,
+      "detected": 0.009
+     },
+     "longestLossHigh": {
+      "threshold": 10,
+      "falseAlarm": 0.0393,
+      "detected": 0.01165
+     },
+     "pooledAfterWins": {
+      "honest": 0.4958017415149748,
+      "rigged": 0.425864178717481
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5040403440386234,
+      "rigged": 0.5749044649811207
+     },
+     "gamesAfterWins": {
+      "honest": 24.43275,
+      "rigged": 21.9833
+     },
+     "gamesAfterLosses": {
+      "honest": 24.41005,
+      "rigged": 21.9553
+     },
+     "gamesAfterStreak": {
+      "honest": 48.8428,
+      "rigged": 43.9386
+     }
+    },
+    {
+     "games": 500,
+     "afterWinsLow": {
+      "threshold": 0.38181818181818183,
+      "falseAlarm": 0.0488,
+      "detected": 0.2621
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5873015873015873,
+      "falseAlarm": 0.0493,
+      "detected": 0.00245
+     },
+     "afterLossesLow": {
+      "threshold": 0.41333333333333333,
+      "falseAlarm": 0.04935,
+      "detected": 0.00195
+     },
+     "afterLossesHigh": {
+      "threshold": 0.6153846153846154,
+      "falseAlarm": 0.0489,
+      "detected": 0.2751
+     },
+     "contLow": {
+      "threshold": 0.4153846153846154,
+      "falseAlarm": 0.05,
+      "detected": 0.42525
+     },
+     "contHigh": {
+      "threshold": 0.5639097744360902,
+      "falseAlarm": 0.04965,
+      "detected": 0.0003
+     },
+     "repeatLow": {
+      "threshold": 0.46092184368737477,
+      "falseAlarm": 0.0419,
+      "detected": 0.1487
+     },
+     "repeatHigh": {
+      "threshold": 0.5350701402805611,
+      "falseAlarm": 0.04535,
+      "detected": 0.0052
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.0246,
+      "detected": 0.00515
+     },
+     "pooledAfterWins": {
+      "honest": 0.4950462203698117,
+      "rigged": 0.42617870868043195
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5042036397427941,
+      "rigged": 0.5741345107826198
+     },
+     "gamesAfterWins": {
+      "honest": 61.49345,
+      "rigged": 55.48975
+     },
+     "gamesAfterLosses": {
+      "honest": 61.5538,
+      "rigged": 55.47585
+     },
+     "gamesAfterStreak": {
+      "honest": 123.04725,
+      "rigged": 110.9656
+     }
+    },
+    {
+     "games": 1000,
+     "afterWinsLow": {
+      "threshold": 0.41836734693877553,
+      "falseAlarm": 0.04995,
+      "detected": 0.4465
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5620915032679739,
+      "falseAlarm": 0.04985,
+      "detected": 0.0003
+     },
+     "afterLossesLow": {
+      "threshold": 0.43902439024390244,
+      "falseAlarm": 0.0498,
+      "detected": 0.00055
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5803571428571429,
+      "falseAlarm": 0.0495,
+      "detected": 0.4565
+     },
+     "contLow": {
+      "threshold": 0.4398148148148148,
+      "falseAlarm": 0.04995,
+      "detected": 0.6712
+     },
+     "contHigh": {
+      "threshold": 0.5450980392156862,
+      "falseAlarm": 0.0497,
+      "detected": 0
+     },
+     "repeatLow": {
+      "threshold": 0.4724724724724725,
+      "falseAlarm": 0.04695,
+      "detected": 0.25515
+     },
+     "repeatHigh": {
+      "threshold": 0.5245245245245245,
+      "falseAlarm": 0.04535,
+      "detected": 0.0015
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.04715,
+      "detected": 0.0097
+     },
+     "pooledAfterWins": {
+      "honest": 0.4953745427502909,
+      "rigged": 0.4261201962681708
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5045043148384694,
+      "rigged": 0.5741806280521445
+     },
+     "gamesAfterWins": {
+      "honest": 123.44185,
+      "rigged": 111.1948
+     },
+     "gamesAfterLosses": {
+      "honest": 123.49825,
+      "rigged": 111.20255
+     },
+     "gamesAfterStreak": {
+      "honest": 246.9401,
+      "rigged": 222.39735000000002
+     }
+    },
+    {
+     "games": 2000,
+     "afterWinsLow": {
+      "threshold": 0.44155844155844154,
+      "falseAlarm": 0.0496,
+      "detected": 0.6911
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5440613026819924,
+      "falseAlarm": 0.04995,
+      "detected": 0
+     },
+     "afterLossesLow": {
+      "threshold": 0.45703125,
+      "falseAlarm": 0.04975,
+      "detected": 0.00005
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5576923076923077,
+      "falseAlarm": 0.0498,
+      "detected": 0.69905
+     },
+     "contLow": {
+      "threshold": 0.4570230607966457,
+      "falseAlarm": 0.04975,
+      "detected": 0.9107
+     },
+     "contHigh": {
+      "threshold": 0.5306513409961686,
+      "falseAlarm": 0.0499,
+      "detected": 0
+     },
+     "repeatLow": {
+      "threshold": 0.4797398699349675,
+      "falseAlarm": 0.0464,
+      "detected": 0.40775
+     },
+     "repeatHigh": {
+      "threshold": 0.5167583791895948,
+      "falseAlarm": 0.04725,
+      "detected": 0.0005
+     },
+     "longestLossHigh": {
+      "threshold": 13,
+      "falseAlarm": 0.04715,
+      "detected": 0.0074
+     },
+     "pooledAfterWins": {
+      "honest": 0.49539908910114927,
+      "rigged": 0.4262318225789437
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047832985568607,
+      "rigged": 0.573705704862187
+     },
+     "gamesAfterWins": {
+      "honest": 247.21735,
+      "rigged": 222.7695
+     },
+     "gamesAfterLosses": {
+      "honest": 247.2457,
+      "rigged": 222.86165
+     },
+     "gamesAfterStreak": {
+      "honest": 494.46305,
+      "rigged": 445.63115
+     }
+    }
+   ]
+  },
+  {
+   "rig": "verlierer",
+   "windows": [
+    {
+     "games": 100,
+     "afterWinsLow": {
+      "threshold": 0.2,
+      "falseAlarm": 0.04285,
+      "detected": 0.0183
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6842105263157895,
+      "falseAlarm": 0.04785,
+      "detected": 0.1194
+     },
+     "afterLossesLow": {
+      "threshold": 0.3157894736842105,
+      "falseAlarm": 0.04585,
+      "detected": 0.1182
+     },
+     "afterLossesHigh": {
+      "threshold": 0.8,
+      "falseAlarm": 0.04375,
+      "detected": 0.02005
+     },
+     "contLow": {
+      "threshold": 0.29411764705882354,
+      "falseAlarm": 0.04745,
+      "detected": 0.01555
+     },
+     "contHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0485,
+      "detected": 0.1629
+     },
+     "repeatLow": {
+      "threshold": 0.41414141414141414,
+      "falseAlarm": 0.038,
+      "detected": 0.0234
+     },
+     "repeatHigh": {
+      "threshold": 0.5858585858585859,
+      "falseAlarm": 0.03285,
+      "detected": 0.078
+     },
+     "longestLossHigh": {
+      "threshold": 9,
+      "falseAlarm": 0.03835,
+      "detected": 0.0833
+     },
+     "pooledAfterWins": {
+      "honest": 0.4960136272045535,
+      "rigged": 0.5572146462829509
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047061710525769,
+      "rigged": 0.4427172633578974
+     },
+     "gamesAfterWins": {
+      "honest": 12.03475,
+      "rigged": 13.20335
+     },
+     "gamesAfterLosses": {
+      "honest": 12.02145,
+      "rigged": 13.21035
+     },
+     "gamesAfterStreak": {
+      "honest": 24.0562,
+      "rigged": 26.4137
+     }
+    },
+    {
+     "games": 200,
+     "afterWinsLow": {
+      "threshold": 0.3,
+      "falseAlarm": 0.0484,
+      "detected": 0.0126
+     },
+     "afterWinsHigh": {
+      "threshold": 0.6363636363636364,
+      "falseAlarm": 0.0471,
+      "detected": 0.1543
+     },
+     "afterLossesLow": {
+      "threshold": 0.36363636363636365,
+      "falseAlarm": 0.0463,
+      "detected": 0.157
+     },
+     "afterLossesHigh": {
+      "threshold": 0.7,
+      "falseAlarm": 0.0465,
+      "detected": 0.01205
+     },
+     "contLow": {
+      "threshold": 0.3611111111111111,
+      "falseAlarm": 0.0483,
+      "detected": 0.0071
+     },
+     "contHigh": {
+      "threshold": 0.6,
+      "falseAlarm": 0.0475,
+      "detected": 0.228
+     },
+     "repeatLow": {
+      "threshold": 0.44221105527638194,
+      "falseAlarm": 0.04655,
+      "detected": 0.02285
+     },
+     "repeatHigh": {
+      "threshold": 0.5577889447236181,
+      "falseAlarm": 0.04015,
+      "detected": 0.1159
+     },
+     "longestLossHigh": {
+      "threshold": 10,
+      "falseAlarm": 0.0393,
+      "detected": 0.0927
+     },
+     "pooledAfterWins": {
+      "honest": 0.4958017415149748,
+      "rigged": 0.5569165554420527
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5040403440386234,
+      "rigged": 0.4429793280162084
+     },
+     "gamesAfterWins": {
+      "honest": 24.43275,
+      "rigged": 26.8226
+     },
+     "gamesAfterLosses": {
+      "honest": 24.41005,
+      "rigged": 26.85035
+     },
+     "gamesAfterStreak": {
+      "honest": 48.8428,
+      "rigged": 53.67295
+     }
+    },
+    {
+     "games": 500,
+     "afterWinsLow": {
+      "threshold": 0.38181818181818183,
+      "falseAlarm": 0.0488,
+      "detected": 0.00345
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5873015873015873,
+      "falseAlarm": 0.0493,
+      "detected": 0.28615
+     },
+     "afterLossesLow": {
+      "threshold": 0.41333333333333333,
+      "falseAlarm": 0.04935,
+      "detected": 0.2884
+     },
+     "afterLossesHigh": {
+      "threshold": 0.6153846153846154,
+      "falseAlarm": 0.0489,
+      "detected": 0.00415
+     },
+     "contLow": {
+      "threshold": 0.4153846153846154,
+      "falseAlarm": 0.05,
+      "detected": 0.0018
+     },
+     "contHigh": {
+      "threshold": 0.5639097744360902,
+      "falseAlarm": 0.04965,
+      "detected": 0.4317
+     },
+     "repeatLow": {
+      "threshold": 0.46092184368737477,
+      "falseAlarm": 0.0419,
+      "detected": 0.0098
+     },
+     "repeatHigh": {
+      "threshold": 0.5350701402805611,
+      "falseAlarm": 0.04535,
+      "detected": 0.1936
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.0246,
+      "detected": 0.0665
+     },
+     "pooledAfterWins": {
+      "honest": 0.4950462203698117,
+      "rigged": 0.5580076392120652
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5042036397427941,
+      "rigged": 0.44226346681771983
+     },
+     "gamesAfterWins": {
+      "honest": 61.49345,
+      "rigged": 67.79495
+     },
+     "gamesAfterLosses": {
+      "honest": 61.5538,
+      "rigged": 67.7907
+     },
+     "gamesAfterStreak": {
+      "honest": 123.04725,
+      "rigged": 135.58565
+     }
+    },
+    {
+     "games": 1000,
+     "afterWinsLow": {
+      "threshold": 0.41836734693877553,
+      "falseAlarm": 0.04995,
+      "detected": 0.00085
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5620915032679739,
+      "falseAlarm": 0.04985,
+      "detected": 0.45015
+     },
+     "afterLossesLow": {
+      "threshold": 0.43902439024390244,
+      "falseAlarm": 0.0498,
+      "detected": 0.46265
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5803571428571429,
+      "falseAlarm": 0.0495,
+      "detected": 0.0015
+     },
+     "contLow": {
+      "threshold": 0.4398148148148148,
+      "falseAlarm": 0.04995,
+      "detected": 0.0003
+     },
+     "contHigh": {
+      "threshold": 0.5450980392156862,
+      "falseAlarm": 0.0497,
+      "detected": 0.65885
+     },
+     "repeatLow": {
+      "threshold": 0.4724724724724725,
+      "falseAlarm": 0.04695,
+      "detected": 0.00465
+     },
+     "repeatHigh": {
+      "threshold": 0.5245245245245245,
+      "falseAlarm": 0.04535,
+      "detected": 0.28275
+     },
+     "longestLossHigh": {
+      "threshold": 12,
+      "falseAlarm": 0.04715,
+      "detected": 0.1292
+     },
+     "pooledAfterWins": {
+      "honest": 0.4953745427502909,
+      "rigged": 0.5579592848333393
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5045043148384694,
+      "rigged": 0.4424791850948059
+     },
+     "gamesAfterWins": {
+      "honest": 123.44185,
+      "rigged": 135.9739
+     },
+     "gamesAfterLosses": {
+      "honest": 123.49825,
+      "rigged": 135.8882
+     },
+     "gamesAfterStreak": {
+      "honest": 246.9401,
+      "rigged": 271.8621
+     }
+    },
+    {
+     "games": 2000,
+     "afterWinsLow": {
+      "threshold": 0.44155844155844154,
+      "falseAlarm": 0.0496,
+      "detected": 0.00015
+     },
+     "afterWinsHigh": {
+      "threshold": 0.5440613026819924,
+      "falseAlarm": 0.04995,
+      "detected": 0.6823
+     },
+     "afterLossesLow": {
+      "threshold": 0.45703125,
+      "falseAlarm": 0.04975,
+      "detected": 0.6927
+     },
+     "afterLossesHigh": {
+      "threshold": 0.5576923076923077,
+      "falseAlarm": 0.0498,
+      "detected": 0.00015
+     },
+     "contLow": {
+      "threshold": 0.4570230607966457,
+      "falseAlarm": 0.04975,
+      "detected": 0
+     },
+     "contHigh": {
+      "threshold": 0.5306513409961686,
+      "falseAlarm": 0.0499,
+      "detected": 0.89565
+     },
+     "repeatLow": {
+      "threshold": 0.4797398699349675,
+      "falseAlarm": 0.0464,
+      "detected": 0.0017
+     },
+     "repeatHigh": {
+      "threshold": 0.5167583791895948,
+      "falseAlarm": 0.04725,
+      "detected": 0.4402
+     },
+     "longestLossHigh": {
+      "threshold": 13,
+      "falseAlarm": 0.04715,
+      "detected": 0.1392
+     },
+     "pooledAfterWins": {
+      "honest": 0.49539908910114927,
+      "rigged": 0.5579709958677777
+     },
+     "pooledAfterLosses": {
+      "honest": 0.5047832985568607,
+      "rigged": 0.4421893398975552
+     },
+     "gamesAfterWins": {
+      "honest": 247.21735,
+      "rigged": 272.3474
+     },
+     "gamesAfterLosses": {
+      "honest": 247.2457,
+      "rigged": 272.2638
+     },
+     "gamesAfterStreak": {
+      "honest": 494.46305,
+      "rigged": 544.6112
+     }
+    }
+   ]
+  }
+ ],
+ "strength": [
+  {
+   "rig": "bremse",
+   "force": 0,
+   "hurtChance": 0.4156765205907991,
+   "hurtShare": 0.112769325,
+   "streak7": 0.27295,
+   "streak10": 0.0289,
+   "afterWins": 0.4160666339853114,
+   "afterLosses": 0.5208912085753571,
+   "at100": {
+    "name": "Serie geht weiter (selten)",
+    "threshold": 0.29411764705882354,
+    "falseAlarm": 0.04745,
+    "detected": 0.1015
+   },
+   "at200": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.3,
+    "falseAlarm": 0.0484,
+    "detected": 0.1568
+   }
+  },
+  {
+   "rig": "bremse",
+   "force": 25,
+   "hurtChance": 0.39272450863620645,
+   "hurtShare": 0.10991325,
+   "streak7": 0.25545,
+   "streak10": 0.02475,
+   "afterWins": 0.39351449944588107,
+   "afterLosses": 0.5272690491948907,
+   "at100": {
+    "name": "Serie geht weiter (selten)",
+    "threshold": 0.29411764705882354,
+    "falseAlarm": 0.04745,
+    "detected": 0.12575
+   },
+   "at200": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.3,
+    "falseAlarm": 0.0484,
+    "detected": 0.20825
+   }
+  },
+  {
+   "rig": "bremse",
+   "force": 50,
+   "hurtChance": 0.36822126085693013,
+   "hurtShare": 0.1065935,
+   "streak7": 0.2379,
+   "streak10": 0.0209,
+   "afterWins": 0.3683578848104702,
+   "afterLosses": 0.5348530836004304,
+   "at100": {
+    "name": "Serie geht weiter (selten)",
+    "threshold": 0.29411764705882354,
+    "falseAlarm": 0.04745,
+    "detected": 0.15745
+   },
+   "at200": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.3,
+    "falseAlarm": 0.0484,
+    "detected": 0.2799
+   }
+  },
+  {
+   "rig": "bremse",
+   "force": 100,
+   "hurtChance": 0.31708666636276844,
+   "hurtShare": 0.10015325,
+   "streak7": 0.2069,
+   "streak10": 0.015,
+   "afterWins": 0.3185418160897983,
+   "afterLosses": 0.5487677364215802,
+   "at100": {
+    "name": "Serie geht weiter (selten)",
+    "threshold": 0.29411764705882354,
+    "falseAlarm": 0.04745,
+    "detected": 0.23085
+   },
+   "at200": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.3,
+    "falseAlarm": 0.0484,
+    "detected": 0.4489
+   }
+  },
+  {
+   "rig": "bremse",
+   "force": 150,
+   "hurtChance": 0.26678158182139533,
+   "hurtShare": 0.09389025,
+   "streak7": 0.1703,
+   "streak10": 0.01,
+   "afterWins": 0.266585208273073,
+   "afterLosses": 0.5656294397317457,
+   "at100": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.2,
+    "falseAlarm": 0.04285,
+    "detected": 0.33305
+   },
+   "at200": {
+    "name": "Siegquote nach 3 Siegen (tief)",
+    "threshold": 0.3,
+    "falseAlarm": 0.0484,
+    "detected": 0.65095
+   }
+  },
+  {
+   "rig": "verlierer",
+   "force": 0,
+   "hurtChance": 0.44204411757421447,
+   "hurtShare": 0.13633235,
+   "streak7": 0.4507,
+   "streak10": 0.0833,
+   "afterWins": 0.5569165554420527,
+   "afterLosses": 0.4429793280162084,
+   "at100": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6363636363636364,
+    "falseAlarm": 0.0485,
+    "detected": 0.1629
+   },
+   "at200": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6,
+    "falseAlarm": 0.0475,
+    "detected": 0.228
+   }
+  },
+  {
+   "rig": "verlierer",
+   "force": 25,
+   "hurtChance": 0.42660869088024805,
+   "hurtShare": 0.1398245,
+   "streak7": 0.49635,
+   "streak10": 0.09565,
+   "afterWins": 0.5723310572511034,
+   "afterLosses": 0.42661339800115444,
+   "at100": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6363636363636364,
+    "falseAlarm": 0.0485,
+    "detected": 0.2087
+   },
+   "at200": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6,
+    "falseAlarm": 0.0475,
+    "detected": 0.31005
+   }
+  },
+  {
+   "rig": "verlierer",
+   "force": 50,
+   "hurtChance": 0.4108839028108997,
+   "hurtShare": 0.1434165,
+   "streak7": 0.53565,
+   "streak10": 0.1096,
+   "afterWins": 0.5883021372627107,
+   "afterLosses": 0.4106154790785243,
+   "at100": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6363636363636364,
+    "falseAlarm": 0.0485,
+    "detected": 0.26315
+   },
+   "at200": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6,
+    "falseAlarm": 0.0475,
+    "detected": 0.4019
+   }
+  },
+  {
+   "rig": "verlierer",
+   "force": 100,
+   "hurtChance": 0.3808113591076352,
+   "hurtShare": 0.15112725,
+   "streak7": 0.6134,
+   "streak10": 0.14155,
+   "afterWins": 0.6189912424326389,
+   "afterLosses": 0.3807590032165137,
+   "at100": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6363636363636364,
+    "falseAlarm": 0.0485,
+    "detected": 0.39275
+   },
+   "at200": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6,
+    "falseAlarm": 0.0475,
+    "detected": 0.59565
+   }
+  },
+  {
+   "rig": "verlierer",
+   "force": 150,
+   "hurtChance": 0.35377017711335773,
+   "hurtShare": 0.159045,
+   "streak7": 0.6781,
+   "streak10": 0.16405,
+   "afterWins": 0.6458736193634821,
+   "afterLosses": 0.35352603591468823,
+   "at100": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6363636363636364,
+    "falseAlarm": 0.0485,
+    "detected": 0.51295
+   },
+   "at200": {
+    "name": "Serie geht weiter (oft)",
+    "threshold": 0.6,
+    "falseAlarm": 0.0475,
+    "detected": 0.7551
+   }
+  }
+ ],
+ "carry": [
+  {
+   "lobby": "Bronze",
+   "from": "Silver",
+   "tiersUp": 1,
+   "gap": 273.0288466382596,
+   "chance": 0.5757859584939509,
+   "formula": 0.577943293740552
+  },
+  {
+   "lobby": "Bronze",
+   "from": "Gold",
+   "tiersUp": 2,
+   "gap": 493.4914997862653,
+   "chance": 0.6338365163108954,
+   "formula": 0.6383369001320179
+  },
+  {
+   "lobby": "Bronze",
+   "from": "Platinum",
+   "tiersUp": 3,
+   "gap": 709.2387157584608,
+   "chance": 0.6880014608832314,
+   "formula": 0.6935016500325794
+  },
+  {
+   "lobby": "Silver",
+   "from": "Gold",
+   "tiersUp": 1,
+   "gap": 219.9723386589308,
+   "chance": 0.560979446363183,
+   "formula": 0.5629768928506054
+  },
+  {
+   "lobby": "Silver",
+   "from": "Platinum",
+   "tiersUp": 2,
+   "gap": 435.70768671783856,
+   "chance": 0.6192703703946638,
+   "formula": 0.6228416088511258
+  },
+  {
+   "lobby": "Silver",
+   "from": "Emerald",
+   "tiersUp": 3,
+   "gap": 677.8436701403854,
+   "chance": 0.6809225236721104,
+   "formula": 0.685765533409368
+  },
+  {
+   "lobby": "Gold",
+   "from": "Platinum",
+   "tiersUp": 1,
+   "gap": 215.77935087793404,
+   "chance": 0.5597868699107121,
+   "formula": 0.5617888408029019
+  },
+  {
+   "lobby": "Gold",
+   "from": "Emerald",
+   "tiersUp": 2,
+   "gap": 457.5326899470117,
+   "chance": 0.6247583290809609,
+   "formula": 0.6287257106628996
+  },
+  {
+   "lobby": "Gold",
+   "from": "Diamond",
+   "tiersUp": 3,
+   "gap": 741.3502696782562,
+   "chance": 0.6961925141878021,
+   "formula": 0.7013031441558925
+  },
+  {
+   "lobby": "Platinum",
+   "from": "Emerald",
+   "tiersUp": 1,
+   "gap": 239.50660722247233,
+   "chance": 0.5664996084415733,
+   "formula": 0.5685020529953068
+  },
+  {
+   "lobby": "Platinum",
+   "from": "Diamond",
+   "tiersUp": 2,
+   "gap": 523.2690384752048,
+   "chance": 0.6419123052369091,
+   "formula": 0.6462133681124874
+  },
+  {
+   "lobby": "Platinum",
+   "from": "Master+",
+   "tiersUp": 3,
+   "gap": 845.4144432771425,
+   "chance": 0.7204540050391256,
+   "formula": 0.7257806194749187
+  }
+ ],
+ "climb": [
+  {
+   "tiers": 1,
+   "players": 1000,
+   "gamesMedian": 193,
+   "gamesP10": 77,
+   "gamesP90": 465,
+   "notArrived": 0,
+   "winrateFirst50": 0.53984,
+   "gapLeftTiers": [
+    {
+     "games": 25,
+     "tiers": 0.8695346421490331
+    },
+    {
+     "games": 50,
+     "tiers": 0.7564876174977244
+    },
+    {
+     "games": 100,
+     "tiers": 0.5967763022268417
+    },
+    {
+     "games": 200,
+     "tiers": 0.40265556764724414
+    },
+    {
+     "games": 400,
+     "tiers": 0.22763491035075278
+    }
+   ]
+  },
+  {
+   "tiers": 2,
+   "players": 1000,
+   "gamesMedian": 307,
+   "gamesP10": 161,
+   "gamesP90": 600,
+   "notArrived": 0,
+   "winrateFirst50": 0.5877,
+   "gapLeftTiers": [
+    {
+     "games": 25,
+     "tiers": 1.689923778163653
+    },
+    {
+     "games": 50,
+     "tiers": 1.4647677921580542
+    },
+    {
+     "games": 100,
+     "tiers": 1.1084876748755197
+    },
+    {
+     "games": 200,
+     "tiers": 0.6639529426110621
+    },
+    {
+     "games": 400,
+     "tiers": 0.29666980042641533
+    }
+   ]
+  }
+ ]
+}

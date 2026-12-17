@@ -1,0 +1,106 @@
+Folge 4, Laeufe. 20000 Spieler, Streuung des Koennens 400 Punkte, k = 24.37, je System 400 Runden Einschwingen, dann 200 Runden gezaehlt.
+Eine Liga ist 243 Punkte breit (Mittel aus Silver, Gold, Platinum), eine Division 61. Ein Sieg bringt 12.2 Punkte, das sind 20 LP bei 400 LP je Liga.
+Wertung und Koennen im ehrlichen System: Steigung 1.002, Rest 105 Punkte = 1.7 Divisionen.
+
+1. NIEDERLAGENSERIEN: Anteil der Spieler mit mindestens einer Serie dieser Laenge
+   System      | 100 Spiele: 5+     7+     10+  | 200 Spiele: 5+     7+     10+  | laengste in 200: Median, 90 %, 99 %, Maximum
+   ehrlich     |             81.2 % 30.9 %  3.9 % |             96.9 % 53.6 %  8.1 % | 7, 9, 12, 19
+   bremse      |             79.5 % 26.9 %  2.9 % |             96.5 % 48.4 %  6.1 % | 6, 9, 12, 18
+   fuenfzig    |             72.0 % 18.4 %  1.4 % |             93.0 % 34.6 %  2.9 % | 6, 8, 11, 16
+   verlierer   |             89.5 % 44.6 %  8.0 % |             99.3 % 71.5 % 16.6 % | 7, 10, 14, 24
+   Muenzwurf   |             81.0 % 31.8 %  4.4 % |             96.6 % 54.4 %  9.0 % | (genau gerechnet)
+
+2. SIEGQUOTE IM NAECHSTEN SPIEL, ueber alle Spieler
+   System      | nach 1+ / 2+ / 3+ / 5+ Niederlagen in Folge   | nach 1+ / 2+ / 3+ / 5+ Siegen in Folge
+   ehrlich     | 50.20 % / 50.33 % / 50.48 % / 50.73 %   | 49.80 % / 49.62 % / 49.47 % / 49.10 %
+   bremse      | 51.33 % / 51.68 % / 52.03 % / 52.71 %   | 48.67 % / 46.39 % / 41.70 % / 41.14 %
+   fuenfzig    | 51.79 % / 53.70 % / 57.37 % / 57.67 %   | 48.21 % / 46.30 % / 42.68 % / 42.20 %
+   verlierer   | 48.54 % / 47.20 % / 44.39 % / 45.08 %   | 51.46 % / 52.86 % / 55.68 % / 55.07 %
+
+3. WAS DAS SYSTEM TUT
+   System      | gebremst: Anteil der Spiele, wahre Siegchance, Mitspieler minus Gegner | bevorzugt: Anteil, Siegchance | uebrige Spiele | auf dem Papier neben 50 %
+   ehrlich     | 0.0 %, -, - | 0.0 %, - | 50.00 % | 0.03 %
+   bremse      | 11.3 %, 41.6 %, -63 Punkte | 0.0 %, - | 51.07 % | 0.27 %
+   fuenfzig    | 11.2 %, 42.6 %, -55 Punkte | 11.2 %, 57.4 % | 50.00 % | 0.35 %
+   verlierer   | 13.6 %, 44.2 %, -50 Punkte | 13.6 %, 55.8 % | 50.00 % | 0.36 %
+
+4. MITSPIELER GEGEN GEGNER (wahres Koennen, Schnitt der 4 Mitspieler minus Schnitt der 5 Gegner, in Punkten)
+   System      | alle Spiele | Siege | Niederlagen | bester Spieler der Lobby: Mitspieler auf dem Papier schwaecher als Gegner | in Wahrheit schwaecher
+   ehrlich     | 0.0 | 11.3 | -11.3 | 100.0 % | 56.4 %
+   bremse      | 0.0 | 11.7 | -11.7 | 99.8 % | 53.8 %
+   fuenfzig    | 0.0 | 11.8 | -11.8 | 99.8 % | 51.4 %
+   verlierer   | 0.0 | 11.6 | -11.6 | 99.8 % | 51.9 %
+   Zum Vergleich: eine Division sind 61 Punkte. Wertungen in einer Lobby liegen im Schnitt 92 Punkte auseinander (hoechste minus niedrigste).
+
+5. WIE AUSGEGLICHEN SIND DIE SPIELE IN WAHRHEIT, UND WIE STARK SCHWANKT EIN SPIELER
+   System      | wahre Siegchance 45-55 % | 40-60 % | Wertung schwankt in 200 Spielen (Divisionen): 10 %, Median, 90 % | Siegquote nach 100 Spielen: 5 % bis 95 % der Spieler | hoechstens 40 % | mindestens 60 %
+   ehrlich     | 41.3 % | 72.7 % | 2.7, 3.7, 5.3 | 43 % bis 57 % | 1.2 % | 1.3 %
+   bremse      | 27.3 % | 67.1 % | 2.4, 3.3, 4.4 | 44 % bis 56 % | 0.4 % | 0.3 %
+   fuenfzig    | 20.3 % | 67.9 % | 2.3, 3.2, 4.3 | 44 % bis 56 % | 0.3 % | 0.3 %
+   verlierer   | 23.2 % | 69.5 % | 2.7, 3.7, 5.0 | 44 % bis 56 % | 0.8 % | 0.9 %
+
+6. KANN EIN EINZELNER SPIELER ES AN SEINEN EIGENEN SPIELEN ERKENNEN?
+   Ein Spieler schlaegt Alarm, wenn sein Wert ausserhalb dessen liegt, was 95 % der Spieler im ehrlichen System sehen.
+   Angegeben ist je System das Merkmal, das am besten trennt: Anteil der Spieler, die Alarm schlagen (im ehrlichen System faelschlich).
+   bremse      |  100 Spiele (20000 Spieler) | 10.1 % (4.9 %) | Serie geht weiter (selten)
+   bremse      |  200 Spiele (20000 Spieler) | 15.4 % (4.9 %) | Siegquote nach 3 Siegen (tief)
+   fuenfzig    |  100 Spiele (20000 Spieler) | 13.7 % (4.9 %) | Serie geht weiter (selten)
+   fuenfzig    |  200 Spiele (20000 Spieler) | 22.0 % (5.0 %) | Serie geht weiter (selten)
+   verlierer   |  100 Spiele (20000 Spieler) | 15.9 % (4.9 %) | Serie geht weiter (oft)
+   verlierer   |  200 Spiele (20000 Spieler) | 22.6 % (4.8 %) | Serie geht weiter (oft)
+   bremse      |  100 Spiele (20000 Spieler) | 10.2 % (4.7 %) | Serie geht weiter (selten)
+   bremse      |  200 Spiele (20000 Spieler) | 15.7 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   bremse      |  500 Spiele (20000 Spieler) | 31.6 % (4.9 %) | Siegquote nach 3 Siegen (tief)
+   bremse      | 1000 Spiele (20000 Spieler) | 53.6 % (5.0 %) | Siegquote nach 3 Siegen (tief)
+   bremse      | 2000 Spiele (20000 Spieler) | 79.8 % (5.0 %) | Siegquote nach 3 Siegen (tief)
+   fuenfzig    |  100 Spiele (20000 Spieler) | 14.0 % (4.7 %) | Serie geht weiter (selten)
+   fuenfzig    |  200 Spiele (20000 Spieler) | 21.5 % (4.8 %) | Serie geht weiter (selten)
+   fuenfzig    |  500 Spiele (20000 Spieler) | 42.5 % (5.0 %) | Serie geht weiter (selten)
+   fuenfzig    | 1000 Spiele (20000 Spieler) | 67.1 % (5.0 %) | Serie geht weiter (selten)
+   fuenfzig    | 2000 Spiele (20000 Spieler) | 91.1 % (5.0 %) | Serie geht weiter (selten)
+   verlierer   |  100 Spiele (20000 Spieler) | 16.3 % (4.9 %) | Serie geht weiter (oft)
+   verlierer   |  200 Spiele (20000 Spieler) | 22.8 % (4.8 %) | Serie geht weiter (oft)
+   verlierer   |  500 Spiele (20000 Spieler) | 43.2 % (5.0 %) | Serie geht weiter (oft)
+   verlierer   | 1000 Spiele (20000 Spieler) | 65.9 % (5.0 %) | Serie geht weiter (oft)
+   verlierer   | 2000 Spiele (20000 Spieler) | 89.6 % (5.0 %) | Serie geht weiter (oft)
+   Worauf ein Spieler dabei schaut (200 Spiele): Siegquote direkt nach mindestens 3 Siegen bzw. 3 Niederlagen, alle Spieler zusammen (ehrlich / gezinkt), und wie viele solche Spiele ein Einzelner hat:
+   bremse      | nach 3 Siegen 49.5 % / 41.7 %, 22 Spiele | nach 3 Niederlagen 50.5 % / 52.0 %, 23 Spiele | gerechnet: legen 47 Spieler ihre je 200 Spiele zusammen, liegt der Unterschied nach 3 Siegen 5 Standardfehler neben dem Zufall
+   fuenfzig    | nach 3 Siegen 49.5 % / 42.7 %, 22 Spiele | nach 3 Niederlagen 50.5 % / 57.4 %, 22 Spiele | gerechnet: legen 62 Spieler ihre je 200 Spiele zusammen, liegt der Unterschied nach 3 Siegen 5 Standardfehler neben dem Zufall
+   verlierer   | nach 3 Siegen 49.5 % / 55.7 %, 27 Spiele | nach 3 Niederlagen 50.5 % / 44.4 %, 27 Spiele | gerechnet: legen 61 Spieler ihre je 200 Spiele zusammen, liegt der Unterschied nach 3 Siegen 5 Standardfehler neben dem Zufall
+
+6b. HAERTEREGLER (20000 Spieler): Das gezinkte System legt verdeckt Punkte obendrauf. Wie hart muss es zinken, damit ein Einzelner es merkt?
+   System      | Punkte | Siegchance der Gebremsten | 7+ / 10+ Niederlagen in Folge in 100 Spielen | Siegquote nach 3+ Siegen / nach 3+ Niederlagen | Alarm nach 100 Spielen | nach 200 Spielen (Fehlalarm) | bestes Merkmal
+   bremse      |      0 |  41.6 % |  27.3 % /  2.9 % | 41.6 % / 52.1 % |  10.2 % |  15.7 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   bremse      |     25 |  39.3 % |  25.5 % /  2.5 % | 39.4 % / 52.7 % |  12.6 % |  20.8 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   bremse      |     50 |  36.8 % |  23.8 % /  2.1 % | 36.8 % / 53.5 % |  15.7 % |  28.0 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   bremse      |    100 |  31.7 % |  20.7 % /  1.5 % | 31.9 % / 54.9 % |  23.1 % |  44.9 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   bremse      |    150 |  26.7 % |  17.0 % /  1.0 % | 26.7 % / 56.6 % |  33.3 % |  65.1 % (4.8 %) | Siegquote nach 3 Siegen (tief)
+   verlierer   |      0 |  44.2 % |  45.1 % /  8.3 % | 55.7 % / 44.3 % |  16.3 % |  22.8 % (4.8 %) | Serie geht weiter (oft)
+   verlierer   |     25 |  42.7 % |  49.6 % /  9.6 % | 57.2 % / 42.7 % |  20.9 % |  31.0 % (4.8 %) | Serie geht weiter (oft)
+   verlierer   |     50 |  41.1 % |  53.6 % / 11.0 % | 58.8 % / 41.1 % |  26.3 % |  40.2 % (4.8 %) | Serie geht weiter (oft)
+   verlierer   |    100 |  38.1 % |  61.3 % / 14.2 % | 61.9 % / 38.1 % |  39.3 % |  59.6 % (4.8 %) | Serie geht weiter (oft)
+   verlierer   |    150 |  35.4 % |  67.8 % / 16.4 % | 64.6 % / 35.4 % |  51.3 % |  75.5 % (4.8 %) | Serie geht weiter (oft)
+
+7. EINE LIGA BESSER ALS DIE NEUN ANDEREN (ehrliches System, je 200.000 Lobbys)
+   Der Spieler hat das Koennen des Durchschnitts der hoeheren Liga und steht mit seiner Wertung in der tieferen.
+   Silver   in Bronze   | 1 Liga(en) hoeher | Koennen 273 Punkte ueber den anderen | Siegquote 57.6 % (Formel 57.8 %)
+   Gold     in Bronze   | 2 Liga(en) hoeher | Koennen 493 Punkte ueber den anderen | Siegquote 63.4 % (Formel 63.8 %)
+   Platinum in Bronze   | 3 Liga(en) hoeher | Koennen 709 Punkte ueber den anderen | Siegquote 68.8 % (Formel 69.4 %)
+   Gold     in Silver   | 1 Liga(en) hoeher | Koennen 220 Punkte ueber den anderen | Siegquote 56.1 % (Formel 56.3 %)
+   Platinum in Silver   | 2 Liga(en) hoeher | Koennen 436 Punkte ueber den anderen | Siegquote 61.9 % (Formel 62.3 %)
+   Emerald  in Silver   | 3 Liga(en) hoeher | Koennen 678 Punkte ueber den anderen | Siegquote 68.1 % (Formel 68.6 %)
+   Platinum in Gold     | 1 Liga(en) hoeher | Koennen 216 Punkte ueber den anderen | Siegquote 56.0 % (Formel 56.2 %)
+   Emerald  in Gold     | 2 Liga(en) hoeher | Koennen 458 Punkte ueber den anderen | Siegquote 62.5 % (Formel 62.9 %)
+   Diamond  in Gold     | 3 Liga(en) hoeher | Koennen 741 Punkte ueber den anderen | Siegquote 69.6 % (Formel 70.1 %)
+   Emerald  in Platinum | 1 Liga(en) hoeher | Koennen 240 Punkte ueber den anderen | Siegquote 56.6 % (Formel 56.9 %)
+   Diamond  in Platinum | 2 Liga(en) hoeher | Koennen 523 Punkte ueber den anderen | Siegquote 64.2 % (Formel 64.6 %)
+   Master+  in Platinum | 3 Liga(en) hoeher | Koennen 845 Punkte ueber den anderen | Siegquote 72.0 % (Formel 72.6 %)
+
+8. ZU TIEF EINGESTUFT (ehrliches System, je 1.000 Spieler aus Silver bis Platinum, Wertung auf Koennen minus 1 bzw. 2 Ligen gesetzt)
+   Angekommen heisst: Wertung hoechstens eine halbe Division unter dem Koennen.
+   1 Liga(en) zu tief | Spiele bis zur Ankunft: 10 % 77, Median 193, 90 % 465 | nach 1500 Spielen nicht angekommen: 0.0 % | Siegquote in den ersten 50 Spielen: 54.0 %
+      Rueckstand in Ligen nach 25 Spielen 0.87, 50 Spielen 0.76, 100 Spielen 0.60, 200 Spielen 0.40, 400 Spielen 0.23
+   2 Liga(en) zu tief | Spiele bis zur Ankunft: 10 % 161, Median 307, 90 % 600 | nach 1500 Spielen nicht angekommen: 0.0 % | Siegquote in den ersten 50 Spielen: 58.8 %
+      Rueckstand in Ligen nach 25 Spielen 1.69, 50 Spielen 1.46, 100 Spielen 1.11, 200 Spielen 0.66, 400 Spielen 0.30
+
+Laufzeit 164 s.
