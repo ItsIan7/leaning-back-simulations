@@ -1,0 +1,27 @@
+Folge 5, Zusatz: Liga nach Koennen (Zeile) gegen Liga nach Wertung (Spalte) nach 1.000 Spielen, 100000 Spieler, Startwert 2026.
+
+== ehrlich
+Koennen \ Wertung        Iron   Bronze   Silver     Gold Platinum  Emerald  Diamond  Master+
+Iron                     2725      975        2        0        0        0        0        0
+Bronze                    976    11205     3415      113        0        0        0        0
+Silver                      1     3404    12467     4694      146        1        0        0
+Gold                        0      125     4672    13956     4411      150        0        0
+Platinum                    0        0      156     4379    10672     3202        2        0
+Emerald                     0        0        1      172     3168     8930     1232        5
+Diamond                     0        0        0        0       14     1218     2421      249
+Master+                     0        0        0        0        0        7      247      487
+Koennen Silver, Wertung Platinum oder hoeher: 147 von 20713 (0.7 %)
+Koennen Platinum, Wertung Silver oder tiefer: 156 von 18411 (0.8 %)
+
+== ausgleich (auf dem Papier gleich)
+Koennen \ Wertung        Iron   Bronze   Silver     Gold Platinum  Emerald  Diamond  Master+
+Iron                     1135     1651      654      223       37        2        0        0
+Bronze                   1621     5460     4574     2762     1022      251       18        1
+Silver                    651     4520     6082     5443     2863     1055       95        4
+Gold                      238     2784     5436     6820     4954     2666      388       28
+Platinum                   48     1037     2799     4947     4923     3728      849       80
+Emerald                     9      244     1060     2672     3703     4145     1437      238
+Diamond                     0       13      106      418      836     1423      871      235
+Master+                     0        0        2       29       73      238      244      155
+Koennen Silver, Wertung Platinum oder hoeher: 4017 von 20713 (19.4 %)
+Koennen Platinum, Wertung Silver oder tiefer: 3884 von 18411 (21.1 %)

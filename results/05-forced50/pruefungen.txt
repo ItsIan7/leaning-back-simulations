@@ -1,0 +1,25 @@
+1. pickEven: gueltige Aufteilung, haelt die Papier-Grenze ein, und ist in Wahrheit nie ungleicher als die ehrliche Aufteilung.
+   ok     Index immer zwischen 0 und 125
+   ok     auf dem Papier nie mehr als tol schlechter als die beste Aufteilung (tol 0, 5, unbegrenzt)
+   ok     nach dem Wissen des Systems nie ungleicher als die ehrliche Aufteilung
+   ok     ohne Papier-Grenze in 99.07 % der Lobbys echt gleicher als die ehrliche Aufteilung
+2. Zaehlwerk fuer Bloecke aus 20 Spielen, an Muenzwuerfen geprueft.
+   ok     Paare gezaehlt: 380000 (erwartet 380000)
+   ok     nach 14 von 20 folgen bei Muenzwuerfen im Mittel 9.97 Siege (erwartet 10,00; 14156 Faelle)
+   ok     Anteil der Bloecke mit genau 14 Siegen: 3.73 % (genau gerechnet 3,70 %)
+3. Genaue Rechnung fuer die Muenze: Anteil mit Quote zwischen 45 und 55 %.
+   ok     300 Spiele: 92.67 % (Normalnaeherung mit Stetigkeitskorrektur: 92,7 %)
+   ok     100 Spiele: 72.87 % (bekannt: 72,9 %)
+4. ausgleich im Lauf (20.000 Spieler, 200 Runden): Summe der Siege, Papier-Grenze, wahre Siegchance.
+          Papier-Grenze 5: wahre Siegchance im Mittel 0.50 % neben 50 % (ehrlich 5.64 %); auf dem Papier 0.38 % (ehrlich 0.03 %), hoechstens 3.27 %
+   ok     Papier-Grenze 5: die Spiele sind in Wahrheit deutlich ausgeglichener als im ehrlichen System
+   ok     Papier-Grenze 5: Team A gewinnt 50.01 % (keine Seite bevorzugt)
+   ok     Papier-Grenze 5: auf dem Papier im Mittel naeher als 1 Punkt an 50 %
+          Papier-Grenze 5: Steigung Wertung gegen Koennen nach 200 Runden 0.918 (ehrlich 0.999)
+          ohne Papier-Grenze: wahre Siegchance im Mittel 0.11 % neben 50 % (ehrlich 5.64 %); auf dem Papier 2.09 % (ehrlich 0.03 %), hoechstens 16.05 %
+   ok     ohne Papier-Grenze: die Spiele sind in Wahrheit deutlich ausgeglichener als im ehrlichen System
+   ok     ohne Papier-Grenze: Team A gewinnt 50.01 % (keine Seite bevorzugt)
+          ohne Papier-Grenze: Steigung Wertung gegen Koennen nach 200 Runden 0.927 (ehrlich 0.999)
+5. Das ehrliche System rechnet mit dem erweiterten Modell dasselbe wie vorher: siehe Vergleich von sims/ranked-check.ts mit folgen/04-ranked/ergebnisse/pruefungen.txt.
+
+Alle Pruefungen bestanden.
